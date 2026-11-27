@@ -1,0 +1,22 @@
+{
+  "title": "RGB mistr",
+  "description": "Čtyřkolová výzva na přibližování barev pomocí tří RGB kanálů.",
+  "slug": "rgb-mistr",
+  "category": "graphics",
+  "tags": ["RGB", "barvy", "interaktivní výzva"],
+  "level": "beginner",
+  "durationMinutes": 5,
+  "status": "draft",
+  "objectives": ["Upravíš tři RGB kanály a porovnáš výslednou hodnotu s předlohou."],
+  "related": ["rgb-jak-namichat-barvy"],
+  "sources": [],
+  "schemaVersion": 1,
+  "gameType": "rgb-target-match",
+  "scoreModel": "euclidean-srgb",
+  "rounds": [
+    { "id": "round-one", "target": [238, 104, 48] },
+    { "id": "round-two", "target": [0, 204, 255] },
+    { "id": "round-three", "target": [137, 80, 208] },
+    { "id": "round-four", "target": [54, 194, 113] }
+  ]
+}

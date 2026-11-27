@@ -1,0 +1,25 @@
+---
+const channels = [
+  { name: "Červený", label: "R", value: 0, color: "#D94A45" },
+  { name: "Zelený", label: "G", value: 204, color: "#247A4A" },
+  { name: "Modrý", label: "B", value: 255, color: "#265EB6" },
+];
+---
+
+<figure class="rgb-pixel-figure">
+  <div class="rgb-pixel-figure__pixel" style="background-color: #00CCFF" aria-hidden="true"></div>
+  <figcaption>
+    <strong>Jeden vzorový pixel</strong>
+    <span>RGB(0, 204, 255) · #00CCFF</span>
+  </figcaption>
+  <ul class="rgb-channel-list" aria-label="Hodnoty barevných kanálů vzorového pixelu">
+    {channels.map((channel) => (
+      <li>
+        <span class="rgb-channel-list__label" style={`--channel-color: ${channel.color}`}>{channel.label} · {channel.name}</span>
+        <meter min="0" max="255" value={channel.value} aria-label={`${channel.name} kanál, ${channel.value} z 255`}></meter>
+        <span>{channel.value} / 255</span>
+      </li>
+    ))}
+  </ul>
+  <p class="rgb-pixel-figure__note">Schéma hodnot barevné složky; skutečné displeje mohou používat odlišné uspořádání subpixelů.</p>
+</figure>

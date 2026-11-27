@@ -1,0 +1,107 @@
+{
+  "title": "Kvíz o hardware",
+  "description": "Čtyři úlohy o funkcích procesoru, operační paměti, grafické karty a SSD.",
+  "slug": "hardware",
+  "category": "hardware",
+  "tags": ["počítač", "součástky", "CPU", "RAM", "GPU", "SSD"],
+  "level": "beginner",
+  "durationMinutes": 8,
+  "status": "draft",
+  "objectives": [
+    "Přiřadíš základním počítačovým součástkám jejich hlavní funkce.",
+    "Rozlišíš dočasnou operační paměť od trvalého úložiště."
+  ],
+  "related": [],
+  "sources": [
+    {
+      "title": "What Is RAM vs. Processor? — Intel",
+      "url": "https://www.intel.com/content/www/us/en/learn/what-is-ram-vs-processor.html",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "title": "Introduction to PC Components — NVIDIA",
+      "url": "https://www.nvidia.com/en-us/geforce/news/introduction-to-pc-components/",
+      "checkedAt": "2026-11-27"
+    },
+    {
+      "title": "FAQs for SATA and M.2 SSDs — Kingston",
+      "url": "https://www.kingston.com/unitedkingdom/en/ssd/ssd-faq",
+      "checkedAt": "2026-11-27"
+    }
+  ],
+  "schemaVersion": 1,
+  "placement": "standalone",
+  "questions": [
+    {
+      "id": "cpu-instructions",
+      "type": "single",
+      "section": "01 / Základní pojmy",
+      "prompt": "Která součástka má na starosti provádění instrukcí a výpočtů v běžném počítači?",
+      "options": [
+        { "id": "gpu", "label": "Grafická karta (GPU)" },
+        { "id": "cpu", "label": "Procesor (CPU)" },
+        { "id": "ram", "label": "Operační paměť (RAM)" },
+        { "id": "ssd", "label": "SSD" }
+      ],
+      "correctId": "cpu",
+      "points": 1,
+      "explanation": "CPU vykonává instrukce programů a provádí výpočty."
+    },
+    {
+      "id": "identify-memory",
+      "type": "image",
+      "section": "02 / Poznej součástku",
+      "prompt": "Jakou součástku znázorňuje schéma?",
+      "image": {
+        "component": "ram-module",
+        "alt": "Schématické znázornění podlouhlého modulu operační paměti s několika čipy a kontakty.",
+        "caption": "Vlastní schéma RAM modulu; nejde o fotografii konkrétní součástky.",
+        "provenance": "author-created-schematic"
+      },
+      "options": [
+        { "id": "cpu", "label": "Procesor (CPU)" },
+        { "id": "ram", "label": "Operační paměť (RAM)" },
+        { "id": "gpu", "label": "Grafická karta (GPU)" },
+        { "id": "ssd", "label": "SSD" }
+      ],
+      "correctId": "ram",
+      "points": 1,
+      "explanation": "Jde o modul RAM, který dočasně uchovává data potřebná při běhu programů."
+    },
+    {
+      "id": "ssd-no-moving-parts",
+      "type": "boolean",
+      "section": "03 / Ověř si znalosti",
+      "prompt": "SSD neobsahuje pohyblivé mechanické části určené k ukládání dat.",
+      "correct": true,
+      "points": 1,
+      "explanation": "SSD ukládá data do polovodičových paměťových čipů; mechanické plotny a hlavičky používá klasický HDD."
+    },
+    {
+      "id": "match-components",
+      "type": "matching",
+      "section": "04 / Propojení a funkce",
+      "prompt": "Přiřaď jednotlivé součástky k jejich hlavní funkci.",
+      "items": [
+        { "id": "cpu", "label": "CPU" },
+        { "id": "ram", "label": "RAM" },
+        { "id": "gpu", "label": "GPU" },
+        { "id": "ssd", "label": "SSD" }
+      ],
+      "options": [
+        { "id": "graphics", "label": "Zajišťuje zobrazení a zpracování grafiky." },
+        { "id": "temporary-memory", "label": "Dočasně uchovává používaná data a instrukce." },
+        { "id": "instructions", "label": "Provádí instrukce a výpočty." },
+        { "id": "storage", "label": "Trvale ukládá data, aplikace a systém." }
+      ],
+      "correctPairs": [
+        { "itemId": "cpu", "optionId": "instructions" },
+        { "itemId": "ram", "optionId": "temporary-memory" },
+        { "itemId": "gpu", "optionId": "graphics" },
+        { "itemId": "ssd", "optionId": "storage" }
+      ],
+      "points": 1,
+      "explanation": "CPU vykonává instrukce, RAM drží právě používaná data, GPU zpracovává grafiku a SSD trvale uchovává data."
+    }
+  ]
+}

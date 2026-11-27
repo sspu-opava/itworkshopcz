@@ -1,0 +1,107 @@
+---
+title: "(Ne)Bezpečná hesla"
+description: "Prozkoumej, proč některá hesla selhávají, jak délka ovlivňuje počet možností a co můžeš udělat pro lepší ochranu účtů."
+slug: "nebezpecna-hesla"
+category: "cybersecurity"
+tags: ["hesla", "soukromí", "správce hesel", "vícefaktorové ověřování"]
+level: "beginner"
+durationMinutes: 20
+status: "draft"
+objectives:
+  - "Rozlišíš délku, nepředvídatelnost a jedinečnost hesla."
+  - "Vysvětlíš, proč je opakování hesel rizikové."
+  - "Porovnáš prostor kombinací se skutečným rizikem uhodnutí."
+  - "Popíšeš roli správce hesel a vícefaktorového ověřování."
+related: []
+tocExtras:
+  - id: "over-si-znalosti"
+    title: "Ověř si znalosti"
+sources:
+  - title: "NIST SP 800-63B-4 — Password Authenticators"
+    url: "https://pages.nist.gov/800-63-4/sp800-63b/authenticators/"
+    checkedAt: "2026-11-27"
+    note: "Požadavky normy platí pro její vlastní poskytovatele služeb a ověřovatele; nejde o univerzální právní povinnost všech služeb."
+  - title: "NIST SP 800-63B-4 — Strength of Passwords"
+    url: "https://pages.nist.gov/800-63-4/sp800-63b/passwords/"
+    checkedAt: "2026-11-27"
+---
+
+import Callout from "../../components/content/Callout.astro";
+import Comparison from "../../components/content/Comparison.astro";
+import Disclosure from "../../components/ui/Disclosure.astro";
+import QuizPreview from "../../components/quiz/QuizPreview.astro";
+import passwordQuiz from "../quizzes/nebezpecna-hesla-check.json";
+
+## 01 / Proč na heslech záleží
+
+Heslo je tajemství, ne dekorace. Má zabránit tomu, aby se k účtu dostal někdo jiný. Krátké, snadno odhadnutelné nebo opakovaně používané heslo může selhat i bez složitého technického útoku.
+
+### Co se naučíš
+
+- Rozlišit délku, náhodnost a předvídatelnost hesla.
+- Vysvětlit, proč je opakování hesel rizikové.
+- Porovnat počet teoretických kombinací s reálnou odolností účtu.
+- Používat správce hesel a vícefaktorové ověřování.
+
+<Callout kind="reflection" title="Zamysli se">
+  Co se může stát, pokud stejné heslo používáš v e-mailu, ve hře a na sociální síti?
+</Callout>
+
+## 02 / Co dělá heslo bezpečnějším?
+
+Samotný vykřičník nebo velké písmeno bezpečnost nezaručí. Důležité jsou dostatečná délka, nepředvídatelnost a jiné heslo pro každou službu.
+
+<Comparison items={[
+  { title: "Předvídatelný vzor", description: "Heslo123! je veřejný výukový příklad, ne bezpečné heslo." },
+  { title: "Delší fráze", description: "mák-lampa-vydra-most pouze ukazuje délku. Slova nebyla náhodně vylosována, proto ji nepoužívej jako skutečné heslo." }
+]} />
+
+Pro vlastní účty používej dlouhá, jedinečná hesla; vhodný je generátor zabudovaný ve správci hesel. Nepoužívej jména, data narození ani známé vzory. Heslo měň při podezření na kompromitaci. NIST ve svých pokynech nedoporučuje vynucovat pravidelné změny bez důkazu, že heslo uniklo.
+
+<Callout kind="warning" title="Ukázky nejsou pro skutečné účty">
+  Všechna hesla a fráze na této stránce jsou veřejné. Nikdy je nepoužívej pro vlastní účet.
+</Callout>
+
+## 03 / Laboratoř hesel
+
+Původní materiál obsahuje kontrolu některých varovných znaků testovacího řetězce. Taková heuristika neumí ověřit, zda heslo uniklo, ani vypočítat skutečnou odolnost proti každému útoku. Skutečné heslo do žádného výukového formuláře nezadávej.
+
+### Co by experiment sledoval
+
+- Délku řetězce.
+- Několik známých začátků a běžných sekvencí.
+- To, že jedinečnost a případný únik nelze bez bezpečného zdroje ověřit.
+
+<Callout kind="explanation" title="Heuristika není bezpečnostní audit">
+  Výsledek bez nalezených varovných znaků nepotvrzuje, že je heslo bezpečné. I užitečnou heuristiku ber jen jako rychlou orientaci, ne jako bezpečnostní audit.
+</Callout>
+
+## 04 / Kolik existuje kombinací?
+
+Pokud je každý znak nezávisle a rovnoměrně vybírán z abecedy o velikosti `A`, řetězec délky `n` má `Aⁿ` možných kombinací. Osm znaků z abecedy o 62 znacích proto dává `62⁸ = 218 340 105 584 896` teoretických možností.
+
+Tento výpočet sám o sobě není odhadem času potřebného k prolomení hesla. Záleží na tom, jak bylo heslo vybráno a uloženo, jaký typ útoku útočník použije a jak služba omezuje pokusy. Předvídatelné vzory mohou prostor možností zmenšit.
+
+<Callout kind="question" title="Proč přibývá tolik možností?">
+  Pokud se přidá jeden další nezávisle náhodně zvolený znak, počet kombinací se násobí velikostí abecedy.
+</Callout>
+
+## 05 / Jak chránit své účty
+
+Bezpečnost účtu nestojí jen na jednom hesle. Kombinuj několik opatření:
+
+1. **Jedinečnost:** každá služba má vlastní heslo.
+2. **Správce hesel:** může vytvářet a uchovávat dlouhá hesla v chráněném úložišti.
+3. **Další faktor:** zapni vícefaktorové ověřování; pokud můžeš, zvol metodu odolnou proti phishingu.
+
+Když služba oznámí únik, změň dotčené heslo a také každé další místo, kde jsi ho použil. Odhlas neznámé relace a zkontroluj nastavení účtu.
+
+<Callout kind="explanation" title="Jednoduché shrnutí">
+  Dlouhé, nepředvídatelné a jedinečné heslo pomáhá. Správce hesel a další ověřovací faktor přidávají další ochranné vrstvy.
+</Callout>
+
+## NIST a délka hesla
+
+NIST SP 800-63B-4 (2025) ve svém prostředí požaduje nejméně 15 znaků pro heslo používané jako jediný ověřovací faktor; pro heslo použité pouze jako součást vícefaktorového ověřování stanoví minimum 8 znaků. Jde o pravidla pro organizace, na které se tyto pokyny vztahují, nikoli o univerzální záruku bezpečnosti ani o povinnost každé služby.
+
+<QuizPreview id="over-si-znalosti" quiz={passwordQuiz} />

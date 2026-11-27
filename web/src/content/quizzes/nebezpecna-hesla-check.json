@@ -1,0 +1,56 @@
+{
+  "title": "Ověř si znalosti o heslech",
+  "description": "Tři otázky k výběru hesla, reakci na únik a vícefaktorovému ověřování.",
+  "slug": "nebezpecna-hesla-check",
+  "category": "cybersecurity",
+  "tags": ["hesla", "soukromí", "vícefaktorové ověřování"],
+  "level": "beginner",
+  "durationMinutes": 3,
+  "status": "draft",
+  "objectives": ["Zvolíš vhodnější princip tvorby hesla.", "Popíšeš základní reakci na únik hesla."],
+  "related": [],
+  "sources": [],
+  "schemaVersion": 1,
+  "placement": "embedded",
+  "questions": [
+    {
+      "id": "choose-password",
+      "type": "single",
+      "section": "Ověř si znalosti",
+      "prompt": "Které heslo je z nabídky lépe zvolené?",
+      "options": [
+        { "id": "pattern", "label": "P@ssw0rd!" },
+        { "id": "generated", "label": "Dlouhé náhodně vygenerované heslo" }
+      ],
+      "correctId": "generated",
+      "points": 1,
+      "explanation": "Délka, nepředvídatelnost a jedinečnost jsou důležitější než předvídatelná obměna běžného slova."
+    },
+    {
+      "id": "respond-to-breach",
+      "type": "single",
+      "section": "Ověř si znalosti",
+      "prompt": "Co udělat, když služba oznámí únik hesel?",
+      "options": [
+        { "id": "change-password", "label": "Změnit dotčené heslo a případná další místa, kde bylo použito." },
+        { "id": "wait-lockout", "label": "Počkat, až mi účet někdo zablokuje." }
+      ],
+      "correctId": "change-password",
+      "points": 1,
+      "explanation": "Změň heslo u dotčené služby a také všude, kde jsi stejné heslo znovu použil."
+    },
+    {
+      "id": "why-mfa",
+      "type": "single",
+      "section": "Ověř si znalosti",
+      "prompt": "Proč zapnout vícefaktorové ověřování?",
+      "options": [
+        { "id": "same-password", "label": "Umožňuje používat stejné heslo všude." },
+        { "id": "additional-proof", "label": "Přidává další požadovaný důkaz totožnosti." }
+      ],
+      "correctId": "additional-proof",
+      "points": 1,
+      "explanation": "MFA přidává druhý faktor. Pokud je dostupná, zvol metodu odolnou proti phishingu."
+    }
+  ]
+}

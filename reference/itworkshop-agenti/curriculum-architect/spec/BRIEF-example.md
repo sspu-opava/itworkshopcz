@@ -1,0 +1,8 @@
+# Autorské zadání – Svět pod lupou
+Agent: ITW Learning Lab, koordinace Visual Studio a Design System. Plán 0.1.0, ID `graphics-pixels`, oblast graphics, související data, prostor Laboratoř, type lab, obtížnost 2 – Středníci, 20 minut (odhad).
+
+Cíl: žák vysvětlí pixel, rozlišení a základní barevnou hloubku; vypočte velikost nekomprimovaného obrazu při zadaných parametrech. Předpoklady: `graphics-rgb`, `data-bits`, násobení a převod bitů na bajty. V případě chybějících znalostí stručně vysvětlit 8 bitů = 1 bajt; odkazy jen na reálný publikovaný obsah. Návaznost `graphics-filters`; cesta `digitalni-barvy`.
+
+Úvod: proč se obrázek při zvětšení mění v mozaiku? Rozliš fyzické subpixely displeje a logické pixely souboru. Experiment: mřížka 8×8 nebo 16×16, výběr pixelu a jeho RGB hodnot, změna rozlišení a barevné hloubky. Kalkulátor pro idealizovaný nekomprimovaný obraz: šířka × výška × bitů na pixel, děleno 8 pro bajty (při dělitelném počtu bitů; jinak explicitní zaokrouhlení pro souvislé zabalení); režie souboru, padding a komprese mimo model. Nezaměňovat rozměry obrazu s DPI. Úloha: vytvoř malý pixelart a odhadni jeho surovou datovou velikost. Ověření: např. 8×8, 24 bitů/pixel = 192 bajtů bez režie. Krátký kvíz a vysvětlení.
+
+Výstup: MDX a využití dostupných Astro komponent, pokud existují a jsou ověřeny; jinak funkční samostatné HTML podle Learning Lab a návrh nových komponent. Bez uploadu skutečných osobních fotografií, bez sítě. Přístupná klávesová volba pixelu, textové hodnoty a čitelný stav nezávislý na barvě. Přesné původní SVG prvky dle Design System. Odborné zdroje ověřit a doložit před vydáním. Akceptace: správnost příkladů, reset, funkčnost více instancí, mobil, klávesnice, skutečný screenshot a doložené testy. Brief není hotový materiál.

@@ -1,0 +1,86 @@
+---
+title: "Jak namíchat barvy"
+description: "Objev model RGB, převáděj barvy mezi číselným a hexadecimálním zápisem a zjisti, jak čísla popisují barvu pixelu."
+slug: "rgb-jak-namichat-barvy"
+category: "graphics"
+tags: ["RGB", "barvy", "pixel", "CSS"]
+level: "beginner"
+durationMinutes: 18
+status: "draft"
+objectives:
+  - "Vysvětlíš zjednodušené sčítání tří světelných kanálů RGB."
+  - "Převedeš osmibitové hodnoty RGB na hexadecimální zápis."
+  - "Popíšeš, jak se z číselných kanálů skládá modelová barva pixelu."
+related: []
+tocExtras:
+  - id: "over-si-znalosti"
+    title: "Ověř si znalosti"
+sources:
+  - title: "CSS Color Module Level 4 — W3C"
+    url: "https://www.w3.org/TR/2026/CRD-css-color-4-20261103/"
+    checkedAt: "2026-11-27"
+    note: "Pracovní specifikace vysvětluje rozdíl mezi gamma-kódovanými RGB hodnotami a lineárním světlem."
+  - title: "rgb() CSS function — MDN Web Docs"
+    url: "https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Values/color_value/rgb"
+    checkedAt: "2026-11-27"
+---
+
+import Callout from "../../components/content/Callout.astro";
+import CodeBlock from "../../components/content/CodeBlock.astro";
+import QuizPreview from "../../components/quiz/QuizPreview.astro";
+import RgbChannelTable from "../../components/content/RgbChannelTable.astro";
+import RgbPixelDiagram from "../../components/content/RgbPixelDiagram.astro";
+import rgbQuiz from "../quizzes/rgb-check.json";
+
+Tři kanály. Miliony číselných kombinací. Objev, proč červená se zelenou v jednoduchém modelu vytvoří žlutou a jak lze stejnou barvu zapsat čísly i kódem.
+
+### Co objevíš
+
+- Jak popsat barvu pomocí červeného, zeleného a modrého kanálu.
+- Co znamenají hodnoty RGB a hexadecimální zápis.
+- Jak se z hodnot barevných složek skládá modelová barva pixelu.
+
+## 01 / Světlo se sčítá
+
+RGB je zkratka anglických slov *Red, Green, Blue*. V běžném osmibitovém zápisu má každý kanál hodnotu od 0 do 255, tedy 256 možných hodnot. Nula znamená, že daná složka není zastoupena; 255 je její nejvyšší číselná hodnota.
+
+V jednoduchém modelu červené, zelené a modré světlo tvoří primární kanály. Jejich kombinace dává žlutou, azurovou, purpurovou a při všech maximálních hodnotách bílou. Tento model pomáhá rozumět obrazovkám; barva na papíře se obvykle vytváří subtraktivně, například tiskem CMYK.
+
+<RgbChannelTable />
+
+<Callout kind="explanation" title="Přesnější pohled na světlo">
+  Uvedená tabulka je zjednodušený model číselných RGB hodnot, ne měření světelného výkonu. Běžné sRGB hodnoty jsou gamma-kódované; přesné výpočty sčítání světla se provádějí v lineárním světelném prostoru. Konkrétní displej, jeho primární barvy i okolní podmínky ovlivňují, jak barvu skutečně vnímáš.
+</Callout>
+
+## 02 / Namíchej vlastní barvu
+
+Digitální barvu popíšou tři číselné kanály. Například `rgb(0, 204, 255)` znamená, že červený kanál je vypnutý, zelený má hodnotu 204 a modrý 255.
+
+Počet kombinací v osmibitovém RGB modelu je `256 × 256 × 256 = 16 777 216`. Je to počet zápisů v tomto modelu, ne slib, že každý displej zobrazí všechny stejně nebo že je lidské oko dokáže všechny rozlišit.
+
+## 03 / Co se skrývá v pixelu?
+
+Pixel je obrazový bod rastrového obrázku. Jeho číselná barva se může popsat trojicí RGB hodnot. Na mnoha displejích se světelný bod skládá z barevných subpixelů, ale jejich uspořádání se podle technologie může lišit.
+
+<RgbPixelDiagram />
+
+## 04 / Výzva: tref se do barvy
+
+Předloha obsahuje hru **RGB mistr**. V každém kole uprav tři kanály tak, aby se výsledná číselná barva co nejvíce přiblížila předloze. Skóre vychází z eukleidovské vzdálenosti hodnot RGB; jde o zjednodušené skóre v číselném modelu, ne o měření lidského vnímání barvy.
+
+## 05 / Barvy v kódu
+
+V CSS můžeš barvu zapsat pomocí `rgb()` nebo hexadecimálního kódu. Hexadecimální zápis používá dvě číslice pro každý kanál; `00`, `CC` a `FF` odpovídají hodnotám 0, 204 a 255.
+
+<CodeBlock
+  filename="barvy.css"
+  language="css"
+  code={`.azurova {
+  background-color: #00CCFF;
+  /* Stejná hodnota: rgb(0, 204, 255) */
+}`}
+/>
+
+Pokud mají všechny tři kanály stejnou hodnotu, dostaneš v tomto modelu odstíny šedi: od černé `rgb(0, 0, 0)` po bílou `rgb(255, 255, 255)`.
+
+<QuizPreview id="over-si-znalosti" quiz={rgbQuiz} />

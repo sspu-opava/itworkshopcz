@@ -1,0 +1,58 @@
+---
+import ArticleHeader from "./ArticleHeader.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumb from "../layout/Breadcrumb.astro";
+
+interface CardItem {
+  href: string;
+  title: string;
+  description: string;
+  category: string;
+  level: string;
+  durationMinutes: number;
+  status: "draft" | "published";
+}
+
+interface Props {
+  title: string;
+  description: string;
+  section: string;
+  items: CardItem[];
+}
+
+const { title, description, section, items } = Astro.props;
+const hasDrafts = items.some((item) => item.status === "draft");
+---
+
+<BaseLayout title={`${title} | ITWORKSHOP`} description={description} navMode="subpage">
+  {hasDrafts && <meta slot="head" name="robots" content="noindex, nofollow" />}
+  <div class="content-index site-width">
+    <Breadcrumb items={[{ label: "Úvod", href: "/" }, { label: section }]} />
+    <ArticleHeader eyebrow="ITWORKSHOP / OBSAH" title={title} lead={description} />
+
+    {hasDrafts && (
+      <p class="content-review-note" role="note">
+        Redakční náhled: níže uvedené materiály jsou rozpracované a nejsou veřejně publikované.
+      </p>
+    )}
+
+    {items.length > 0 ? (
+      <ul class="content-index__list">
+        {items.map((item) => (
+          <li>
+            <article class="content-index__card">
+              <p class="content-index__eyebrow">{item.category} · {item.level} · odhad {item.durationMinutes} min</p>
+              <h2><a href={item.href}>{item.title}</a></h2>
+              <p>{item.description}</p>
+              {item.status === "draft" && <span class="content-status">Rozpracováno</span>}
+            </article>
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <p class="itw-empty-state">
+        Zatím tu není žádný schválený a zveřejněný materiál. Redakční náhledy jsou dostupné pouze při místním vývoji.
+      </p>
+    )}
+  </div>
+</BaseLayout>

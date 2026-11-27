@@ -1,0 +1,59 @@
+{
+  "title": "Ověř si znalosti o RGB",
+  "description": "Tři otázky o sčítání světla, šedé a osmibitovém barevném kanálu.",
+  "slug": "rgb-check",
+  "category": "graphics",
+  "tags": ["RGB", "barvy", "pixel"],
+  "level": "beginner",
+  "durationMinutes": 3,
+  "status": "draft",
+  "objectives": ["Určíš kombinaci kanálů pro žlutou.", "Vysvětlíš hodnotu jednoho osmibitového kanálu."],
+  "related": [],
+  "sources": [],
+  "schemaVersion": 1,
+  "placement": "embedded",
+  "questions": [
+    {
+      "id": "yellow-rgb",
+      "type": "single",
+      "section": "Ověř si znalosti",
+      "prompt": "Která kombinace vytváří čistou žlutou v jednoduchém osmibitovém RGB modelu?",
+      "options": [
+        { "id": "red-green", "label": "(255, 255, 0)" },
+        { "id": "red-blue", "label": "(255, 0, 255)" },
+        { "id": "green-blue", "label": "(0, 255, 255)" }
+      ],
+      "correctId": "red-green",
+      "points": 1,
+      "explanation": "V tomto zjednodušeném modelu tvoří žlutou maximální červený a zelený kanál bez modrého."
+    },
+    {
+      "id": "neutral-rgb",
+      "type": "single",
+      "section": "Ověř si znalosti",
+      "prompt": "Jaký odstín vznikne z hodnot RGB(80, 80, 80)?",
+      "options": [
+        { "id": "blue", "label": "Modrá" },
+        { "id": "dark-gray", "label": "Tmavě šedá" },
+        { "id": "white", "label": "Bílá" }
+      ],
+      "correctId": "dark-gray",
+      "points": 1,
+      "explanation": "Všechny tři stejné kanály vytvářejí neutrální odstín šedi; hodnota 80 je blízko černé oproti maximu 255."
+    },
+    {
+      "id": "eight-bit-values",
+      "type": "single",
+      "section": "Ověř si znalosti",
+      "prompt": "Kolik různých hodnot může mít jeden osmibitový kanál, když počítáme od nuly?",
+      "options": [
+        { "id": "two-hundred-fifty-five", "label": "255" },
+        { "id": "one-hundred-twenty-eight", "label": "128" },
+        { "id": "two-hundred-fifty-six", "label": "256" }
+      ],
+      "correctId": "two-hundred-fifty-six",
+      "points": 1,
+      "explanation": "Osm bitů poskytuje 2⁸ = 256 kombinací, tedy hodnoty od 0 do 255 včetně."
+    }
+  ]
+}

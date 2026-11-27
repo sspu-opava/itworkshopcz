@@ -72,3 +72,7 @@ V `web/` vzniká statický Astro skeleton s TypeScript strict, bez serverového 
 Ověření etapy 1: `npm ci` dokončilo čistou instalaci 271 balíčků; `npm run check` — 0 chyb, 0 varování a 0 upozornění; `npm run build` — 2 statické stránky (`/`, `/404.html`). Playwright s Edge ověřil klávesnicový skip link, kotvy, 404, žádné JavaScriptové chyby ani neočekávané HTTP chyby či externí požadavky. Horizontální přetečení nebylo při 320, 390, 768 ani 1440 CSS px zjištěno. Finální snímky jsou v `docs/screenshots/etapa-1/`.
 
 Homepage nabídne jen textový přehled čtyř formátů a kotvy na skutečné sekce stránky. Neodkazuje na dosud neexistující seznamy, články, Discord ani externí služby. 404 poskytne funkční návrat na úvod. Metadata neobsahují vymyšlenou doménu ani canonical URL.
+
+## Git stav při etapě 3
+
+Při etapě 3 se `git status --short` podařilo spustit. Pracovní strom obsahoval změnu `reference/itworkshop-agenti/README.md` a novou složku `reference/itworkshop-agenti/curriculum-architect/` ještě před doplněním obsahových změn. Zůstaly zachované a nebyly upravovány. Starší poznámky výše popisují stav v okamžiku inventury; nejsou tvrzením o dnešním checkoutu.

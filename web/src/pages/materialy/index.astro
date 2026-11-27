@@ -1,0 +1,15 @@
+---
+import ContentIndexPage from "../../components/content/ContentIndexPage.astro";
+import { asCardItem, getAllContentItems, isVisibleContent } from "../../lib/content";
+
+const entries = (await getAllContentItems())
+  .filter((item) => item.collection === "articles" && isVisibleContent(item))
+  .map(asCardItem);
+---
+
+<ContentIndexPage
+  title="Výukové materiály"
+  description="Čtivé výklady a vzdělávací materiály o digitálním světě."
+  section="Materiály"
+  items={entries}
+/>

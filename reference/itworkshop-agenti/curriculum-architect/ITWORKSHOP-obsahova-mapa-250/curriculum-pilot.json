@@ -1,0 +1,1333 @@
+{
+  "schemaVersion": 1,
+  "version": "0.1.0",
+  "status": "pilot",
+  "levels": [
+    {
+      "id": 1,
+      "label": "Začátečníci",
+      "verb": "Objevuj"
+    },
+    {
+      "id": 2,
+      "label": "Středníci",
+      "verb": "Rozuměj"
+    },
+    {
+      "id": 3,
+      "label": "Znalci",
+      "verb": "Propojuj"
+    },
+    {
+      "id": 4,
+      "label": "Pokročilí",
+      "verb": "Tvoř"
+    },
+    {
+      "id": 5,
+      "label": "Experti",
+      "verb": "Inovuj"
+    }
+  ],
+  "categories": {
+    "hardware": "Hardware",
+    "software": "Software a operační systémy",
+    "programming": "Algoritmizace a programování",
+    "graphics": "Počítačová grafika",
+    "networks": "Internet a počítačové sítě",
+    "cybersecurity": "Kybernetická bezpečnost",
+    "publishing": "Prezentace a digitální publikování",
+    "data": "Data a informace",
+    "ai": "Umělá inteligence",
+    "web": "Webové technologie",
+    "multimedia": "Digitální multimédia"
+  },
+  "spaces": {
+    "study": "Studovna",
+    "lab": "Laboratoř",
+    "workshop": "Dílna",
+    "games": "Herní zóna",
+    "quizomat": "Kvízomat",
+    "projects": "Projektová dílna",
+    "library": "Knihovna",
+    "ideas": "Studna nápadů",
+    "crypt": "Tajemná krypta",
+    "labyrinth": "Labyrint poznání",
+    "lens": "Pod lupou"
+  },
+  "types": [
+    "article",
+    "lab",
+    "tutorial",
+    "game",
+    "quiz",
+    "project",
+    "resource",
+    "tip",
+    "escape-game",
+    "infographic"
+  ],
+  "entries": [
+    {
+      "id": "hardware-inside",
+      "title": "Co se skrývá uvnitř počítače",
+      "description": "Rozpoznat základní součásti počítače a přiřadit jim funkce.",
+      "category": "hardware",
+      "relatedCategories": [],
+      "level": 1,
+      "type": "infographic",
+      "space": "lens",
+      "durationMinutes": 10,
+      "objectives": [
+        "Rozpoznat základní součásti počítače a přiřadit jim funkce."
+      ],
+      "skills": [
+        "hardware-inside-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [],
+      "next": [
+        "hardware-quiz",
+        "hardware-performance"
+      ],
+      "related": [
+        "networks-internet"
+      ],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Přiřadí procesor, RAM, disk a základní desku k jejich rolím.",
+      "activity": "Prozkoumat interaktivní řez počítačem."
+    },
+    {
+      "id": "hardware-quiz",
+      "title": "Kdo je kdo v počítači",
+      "description": "Rozlišit součástky a periferie.",
+      "category": "hardware",
+      "relatedCategories": [],
+      "level": 1,
+      "type": "quiz",
+      "space": "quizomat",
+      "durationMinutes": 8,
+      "objectives": [
+        "Rozlišit součástky a periferie."
+      ],
+      "skills": [
+        "hardware-quiz-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [
+        "hardware-inside"
+      ],
+      "next": [],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Správně zdůvodní funkci vybraných zařízení.",
+      "activity": "Vyřešit obrazové otázky s vysvětlením."
+    },
+    {
+      "id": "hardware-performance",
+      "title": "Souboj procesorů a pamětí",
+      "description": "Rozlišit vliv CPU, RAM a úložiště na různé činnosti.",
+      "category": "hardware",
+      "relatedCategories": [
+        "software"
+      ],
+      "level": 2,
+      "type": "lab",
+      "space": "lab",
+      "durationMinutes": 20,
+      "objectives": [
+        "Rozlišit vliv CPU, RAM a úložiště na různé činnosti."
+      ],
+      "skills": [
+        "hardware-performance-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [
+        "hardware-inside"
+      ],
+      "next": [
+        "hardware-build"
+      ],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Vysvětlí úzké hrdlo ve dvou scénářích.",
+      "activity": "Měnit konfiguraci v modelové simulaci."
+    },
+    {
+      "id": "hardware-build",
+      "title": "Počítač na míru",
+      "description": "Vybrat kompatibilní součásti v zadaném rozpočtu.",
+      "category": "hardware",
+      "relatedCategories": [
+        "data",
+        "publishing"
+      ],
+      "level": 3,
+      "type": "project",
+      "space": "projects",
+      "durationMinutes": 45,
+      "objectives": [
+        "Vybrat kompatibilní součásti v zadaném rozpočtu."
+      ],
+      "skills": [
+        "hardware-build-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [
+        "hardware-performance",
+        "data-table"
+      ],
+      "next": [],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "next",
+      "evidence": "Obhájí kompatibilitu, rozpočet a výkon.",
+      "activity": "Sestavit konfiguraci z fiktivního katalogu."
+    },
+    {
+      "id": "data-bits",
+      "title": "Tajemství nuly a jedničky",
+      "description": "Vysvětlit, jak dva stavy reprezentují informace.",
+      "category": "data",
+      "relatedCategories": [
+        "graphics"
+      ],
+      "level": 1,
+      "type": "lab",
+      "space": "lab",
+      "durationMinutes": 12,
+      "objectives": [
+        "Vysvětlit, jak dva stavy reprezentují informace."
+      ],
+      "skills": [
+        "data-bits-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [],
+      "next": [
+        "data-binary",
+        "graphics-pixels",
+        "data-crypt"
+      ],
+      "related": [
+        "graphics-rgb",
+        "security-passwords"
+      ],
+      "pathways": [
+        "od-bitu-k-pocitaci"
+      ],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Rekonstruuje obraz z bitové mřížky.",
+      "activity": "Zakódovat černobílý obraz pomocí přepínačů."
+    },
+    {
+      "id": "data-binary",
+      "title": "Bitový expres",
+      "description": "Převádět čtyřbitová čísla mezi dvěma soustavami.",
+      "category": "data",
+      "relatedCategories": [
+        "hardware"
+      ],
+      "level": 2,
+      "type": "game",
+      "space": "games",
+      "durationMinutes": 15,
+      "objectives": [
+        "Převádět čtyřbitová čísla mezi dvěma soustavami."
+      ],
+      "skills": [
+        "data-binary-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [
+        "data-bits"
+      ],
+      "next": [
+        "security-cipher",
+        "hardware-logic",
+        "security-escape"
+      ],
+      "related": [],
+      "pathways": [
+        "od-bitu-k-pocitaci"
+      ],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Správně převede různé hodnoty 0–15.",
+      "activity": "Otevírat číselné brány nastavením bitů."
+    },
+    {
+      "id": "data-table",
+      "title": "Jak se z dat stává informace",
+      "description": "Vyvodit jednoduchou informaci z tabulky a grafu.",
+      "category": "data",
+      "relatedCategories": [],
+      "level": 2,
+      "type": "article",
+      "space": "study",
+      "durationMinutes": 20,
+      "objectives": [
+        "Vyvodit jednoduchou informaci z tabulky a grafu."
+      ],
+      "skills": [
+        "data-table-skill"
+      ],
+      "assumedSkills": [
+        "Čtení jednoduché tabulky"
+      ],
+      "prerequisites": [],
+      "next": [
+        "hardware-build",
+        "data-detective",
+        "ai-shapes"
+      ],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Vybere vhodný graf a vysvětlí závěr.",
+      "activity": "Porovnat dva grafy nad fiktivními daty."
+    },
+    {
+      "id": "data-detective",
+      "title": "Datový detektiv",
+      "description": "Odhalit chyby v datech a vyvodit podložené závěry.",
+      "category": "data",
+      "relatedCategories": [
+        "publishing"
+      ],
+      "level": 3,
+      "type": "project",
+      "space": "projects",
+      "durationMinutes": 45,
+      "objectives": [
+        "Odhalit chyby v datech a vyvodit podložené závěry."
+      ],
+      "skills": [
+        "data-detective-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [
+        "data-table"
+      ],
+      "next": [],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "next",
+      "evidence": "Doloží opravy a dva závěry.",
+      "activity": "Vyčistit malou datovou sadu a připravit graf."
+    },
+    {
+      "id": "graphics-rgb",
+      "title": "RGB – Jak namíchat barvy",
+      "description": "Namíchat barvy aditivním skládáním RGB.",
+      "category": "graphics",
+      "relatedCategories": [
+        "hardware",
+        "data"
+      ],
+      "level": 1,
+      "type": "lab",
+      "space": "lab",
+      "durationMinutes": 15,
+      "objectives": [
+        "Namíchat barvy aditivním skládáním RGB."
+      ],
+      "skills": [
+        "graphics-rgb-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [],
+      "next": [
+        "graphics-pixels"
+      ],
+      "related": [
+        "data-bits"
+      ],
+      "pathways": [
+        "digitalni-barvy"
+      ],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Namíchá žlutou, azurovou a bílou a vysvětlí proč.",
+      "activity": "Ovládat světla a RGB mixér."
+    },
+    {
+      "id": "graphics-pixels",
+      "title": "Svět pod lupou",
+      "description": "Vysvětlit pixel, rozlišení a základní barevnou hloubku.",
+      "category": "graphics",
+      "relatedCategories": [
+        "data"
+      ],
+      "level": 2,
+      "type": "lab",
+      "space": "lab",
+      "durationMinutes": 20,
+      "objectives": [
+        "Vysvětlit pixel, rozlišení a základní barevnou hloubku."
+      ],
+      "skills": [
+        "graphics-pixels-skill"
+      ],
+      "assumedSkills": [
+        "Násobení a převod bitů na bajty"
+      ],
+      "prerequisites": [
+        "graphics-rgb",
+        "data-bits"
+      ],
+      "next": [
+        "graphics-filters"
+      ],
+      "related": [],
+      "pathways": [
+        "digitalni-barvy"
+      ],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Vypočte velikost jednoduchého nekomprimovaného obrazu při daných parametrech.",
+      "activity": "Zkoumat a upravovat pixelovou mřížku."
+    },
+    {
+      "id": "graphics-svg",
+      "title": "Obraz z geometrických tvarů",
+      "description": "Vytvořit jednoduchou vektorovou kompozici.",
+      "category": "graphics",
+      "relatedCategories": [
+        "web"
+      ],
+      "level": 2,
+      "type": "tutorial",
+      "space": "workshop",
+      "durationMinutes": 30,
+      "objectives": [
+        "Vytvořit jednoduchou vektorovou kompozici."
+      ],
+      "skills": [
+        "graphics-svg-skill"
+      ],
+      "assumedSkills": [
+        "Souřadnicová rovina"
+      ],
+      "prerequisites": [
+        "web-first"
+      ],
+      "next": [],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Vytvoří čitelný obrázek ze základních tvarů.",
+      "activity": "Měnit souřadnice a vlastnosti SVG tvarů."
+    },
+    {
+      "id": "graphics-filters",
+      "title": "Fotografie jako matematika",
+      "description": "Vysvětlit a implementovat jednoduché úpravy pixelů.",
+      "category": "graphics",
+      "relatedCategories": [
+        "programming",
+        "data"
+      ],
+      "level": 3,
+      "type": "tutorial",
+      "space": "workshop",
+      "durationMinutes": 40,
+      "objectives": [
+        "Vysvětlit a implementovat jednoduché úpravy pixelů."
+      ],
+      "skills": [
+        "graphics-filters-skill"
+      ],
+      "assumedSkills": [
+        "Základní práce s polem"
+      ],
+      "prerequisites": [
+        "graphics-pixels",
+        "programming-basics"
+      ],
+      "next": [
+        "graphics-rasterlab"
+      ],
+      "related": [],
+      "pathways": [
+        "digitalni-barvy"
+      ],
+      "planningStatus": "planned",
+      "priority": "next",
+      "evidence": "Porovná vstup a výstup a vysvětlí transformaci.",
+      "activity": "Upravit jas a převést obraz do odstínů šedi."
+    },
+    {
+      "id": "graphics-rasterlab",
+      "title": "RasterLab – vlastní fotoeditor",
+      "description": "Navrhnout editor s několika obrazovými filtry.",
+      "category": "graphics",
+      "relatedCategories": [
+        "programming",
+        "web"
+      ],
+      "level": 4,
+      "type": "project",
+      "space": "projects",
+      "durationMinutes": 90,
+      "objectives": [
+        "Navrhnout editor s několika obrazovými filtry."
+      ],
+      "skills": [
+        "graphics-rasterlab-skill"
+      ],
+      "assumedSkills": [
+        "Pole, Canvas API, funkce a testování"
+      ],
+      "prerequisites": [
+        "graphics-filters"
+      ],
+      "next": [
+        "graphics-vision"
+      ],
+      "related": [],
+      "pathways": [
+        "digitalni-barvy"
+      ],
+      "planningStatus": "planned",
+      "priority": "later",
+      "evidence": "Předvede funkční editor a test hraničních hodnot.",
+      "activity": "Implementovat ovládání, filtry a reset."
+    },
+    {
+      "id": "graphics-vision",
+      "title": "Inteligentní obrazová laboratoř",
+      "description": "Vyhodnotit algoritmus analýzy obrazu na testovacích datech.",
+      "category": "graphics",
+      "relatedCategories": [
+        "ai",
+        "data",
+        "programming"
+      ],
+      "level": 5,
+      "type": "project",
+      "space": "projects",
+      "durationMinutes": 180,
+      "objectives": [
+        "Vyhodnotit algoritmus analýzy obrazu na testovacích datech."
+      ],
+      "skills": [
+        "graphics-vision-skill"
+      ],
+      "assumedSkills": [
+        "Základy statistiky, evaluace modelu a oddělení testovacích dat"
+      ],
+      "prerequisites": [
+        "graphics-rasterlab",
+        "ai-shapes"
+      ],
+      "next": [],
+      "related": [],
+      "pathways": [
+        "digitalni-barvy"
+      ],
+      "planningStatus": "planned",
+      "priority": "later",
+      "evidence": "Doloží metriky, chyby a limity řešení.",
+      "activity": "Porovnat dvě metody segmentace či klasifikace."
+    },
+    {
+      "id": "programming-picture",
+      "title": "Naprogramuj svůj první obrázek",
+      "description": "Změnit příkazy a pozorovat výsledek kreslení.",
+      "category": "programming",
+      "relatedCategories": [
+        "graphics"
+      ],
+      "level": 1,
+      "type": "tutorial",
+      "space": "workshop",
+      "durationMinutes": 20,
+      "objectives": [
+        "Změnit příkazy a pozorovat výsledek kreslení."
+      ],
+      "skills": [
+        "programming-picture-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [],
+      "next": [
+        "programming-basics",
+        "programming-robot",
+        "programming-reference"
+      ],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Vytvoří vlastní kompozici změnou parametrů.",
+      "activity": "Upravit jednoduchou kresbu v p5.js."
+    },
+    {
+      "id": "programming-basics",
+      "title": "Proměnné, podmínky a cykly",
+      "description": "Použít proměnnou, podmínku a cyklus v jednoduchém programu.",
+      "category": "programming",
+      "relatedCategories": [
+        "graphics"
+      ],
+      "level": 2,
+      "type": "tutorial",
+      "space": "workshop",
+      "durationMinutes": 35,
+      "objectives": [
+        "Použít proměnnou, podmínku a cyklus v jednoduchém programu."
+      ],
+      "skills": [
+        "programming-basics-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [
+        "programming-picture"
+      ],
+      "next": [
+        "graphics-filters",
+        "programming-game"
+      ],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Vysvětlí a upraví chování programu.",
+      "activity": "Vytvořit opakující se animovaný vzor."
+    },
+    {
+      "id": "programming-robot",
+      "title": "Robot v nesnázích",
+      "description": "Sestavit posloupnost příkazů a zkrátit ji cyklem.",
+      "category": "programming",
+      "relatedCategories": [],
+      "level": 2,
+      "type": "game",
+      "space": "games",
+      "durationMinutes": 15,
+      "objectives": [
+        "Sestavit posloupnost příkazů a zkrátit ji cyklem."
+      ],
+      "skills": [
+        "programming-robot-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [
+        "programming-picture"
+      ],
+      "next": [],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Vyřeší bludiště a nahradí opakování cyklem.",
+      "activity": "Navigovat robotem v bludišti."
+    },
+    {
+      "id": "programming-game",
+      "title": "Jak vzniká počítačová hra",
+      "description": "Propojit stav, vstup, pohyb a kolize.",
+      "category": "programming",
+      "relatedCategories": [
+        "graphics"
+      ],
+      "level": 3,
+      "type": "tutorial",
+      "space": "workshop",
+      "durationMinutes": 60,
+      "objectives": [
+        "Propojit stav, vstup, pohyb a kolize."
+      ],
+      "skills": [
+        "programming-game-skill"
+      ],
+      "assumedSkills": [
+        "Funkce a jednoduché objekty"
+      ],
+      "prerequisites": [
+        "programming-basics"
+      ],
+      "next": [
+        "hardware-virtual"
+      ],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "next",
+      "evidence": "Předvede hru se správně zpracovanou kolizí.",
+      "activity": "Vytvořit malou hru s restartem."
+    },
+    {
+      "id": "security-passwords",
+      "title": "(Ne)Bezpečná hesla",
+      "description": "Rozlišit vhodné strategie tvorby a správy hesel.",
+      "category": "cybersecurity",
+      "relatedCategories": [
+        "data"
+      ],
+      "level": 1,
+      "type": "lab",
+      "space": "lab",
+      "durationMinutes": 15,
+      "objectives": [
+        "Rozlišit vhodné strategie tvorby a správy hesel."
+      ],
+      "skills": [
+        "security-passwords-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [],
+      "next": [
+        "security-phishing",
+        "security-cipher"
+      ],
+      "related": [
+        "data-bits"
+      ],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Vysvětlí význam délky, jedinečnosti a správce hesel.",
+      "activity": "Experimentovat výhradně s fiktivními hesly."
+    },
+    {
+      "id": "security-phishing",
+      "title": "Detektiv podvodných zpráv",
+      "description": "Rozpoznat varovné signály a ověřit podezřelou zprávu.",
+      "category": "cybersecurity",
+      "relatedCategories": [
+        "networks"
+      ],
+      "level": 2,
+      "type": "game",
+      "space": "games",
+      "durationMinutes": 15,
+      "objectives": [
+        "Rozpoznat varovné signály a ověřit podezřelou zprávu."
+      ],
+      "skills": [
+        "security-phishing-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [
+        "security-passwords"
+      ],
+      "next": [],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Zvolí bezpečný postup a vysvětlí své rozhodnutí.",
+      "activity": "Rozhodovat o fiktivních zprávách bez reálných odkazů."
+    },
+    {
+      "id": "security-cipher",
+      "title": "Tajemství šifrované zprávy",
+      "description": "Odlišit kódování, šifrování a hashování.",
+      "category": "cybersecurity",
+      "relatedCategories": [
+        "data"
+      ],
+      "level": 3,
+      "type": "lab",
+      "space": "lab",
+      "durationMinutes": 25,
+      "objectives": [
+        "Odlišit kódování, šifrování a hashování."
+      ],
+      "skills": [
+        "security-cipher-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [
+        "data-binary",
+        "security-passwords"
+      ],
+      "next": [
+        "security-escape"
+      ],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "next",
+      "evidence": "Správně popíše účel a omezení každé transformace.",
+      "activity": "Porovnat tři modelové transformace."
+    },
+    {
+      "id": "networks-internet",
+      "title": "Jak se dostane internet do počítače",
+      "description": "Rozlišit Wi-Fi, místní síť, internet a web.",
+      "category": "networks",
+      "relatedCategories": [
+        "hardware",
+        "web"
+      ],
+      "level": 1,
+      "type": "article",
+      "space": "study",
+      "durationMinutes": 12,
+      "objectives": [
+        "Rozlišit Wi-Fi, místní síť, internet a web."
+      ],
+      "skills": [
+        "networks-internet-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [],
+      "next": [
+        "networks-packet"
+      ],
+      "related": [
+        "hardware-inside"
+      ],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Popíše cestu zařízení k internetu.",
+      "activity": "Prozkoumat schéma domácí sítě."
+    },
+    {
+      "id": "networks-packet",
+      "title": "Cesta jednoho paketu",
+      "description": "Vysvětlit základní přenos dat po síti.",
+      "category": "networks",
+      "relatedCategories": [
+        "data"
+      ],
+      "level": 2,
+      "type": "lab",
+      "space": "lab",
+      "durationMinutes": 20,
+      "objectives": [
+        "Vysvětlit základní přenos dat po síti."
+      ],
+      "skills": [
+        "networks-packet-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [
+        "networks-internet"
+      ],
+      "next": [],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Popíše vliv změny trasy a zpoždění.",
+      "activity": "Pozorovat pakety na jednoduchém modelu."
+    },
+    {
+      "id": "web-first",
+      "title": "Můj první web",
+      "description": "Vytvořit stránku s nadpisem, odstavcem a odkazem.",
+      "category": "web",
+      "relatedCategories": [
+        "programming",
+        "publishing"
+      ],
+      "level": 1,
+      "type": "tutorial",
+      "space": "workshop",
+      "durationMinutes": 25,
+      "objectives": [
+        "Vytvořit stránku s nadpisem, odstavcem a odkazem."
+      ],
+      "skills": [
+        "web-first-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [],
+      "next": [
+        "graphics-svg"
+      ],
+      "related": [
+        "publishing-slide"
+      ],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Otevře vlastní stránku v prohlížeči.",
+      "activity": "Upravit lokální HTML soubor."
+    },
+    {
+      "id": "multimedia-sound",
+      "title": "Zvuk, který vidíme",
+      "description": "Rozlišit frekvenci, amplitudu a vzorkování zvuku.",
+      "category": "multimedia",
+      "relatedCategories": [
+        "data"
+      ],
+      "level": 2,
+      "type": "lab",
+      "space": "lab",
+      "durationMinutes": 20,
+      "objectives": [
+        "Rozlišit frekvenci, amplitudu a vzorkování zvuku."
+      ],
+      "skills": [
+        "multimedia-sound-skill"
+      ],
+      "assumedSkills": [
+        "Základní orientace v grafu"
+      ],
+      "prerequisites": [],
+      "next": [],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Vysvětlí vliv frekvence a amplitudy na modelový signál.",
+      "activity": "Měnit parametry vlny s volitelným zvukem."
+    },
+    {
+      "id": "ai-intro",
+      "title": "Je AI opravdu inteligentní?",
+      "description": "Rozpoznat možnosti a omezení AI.",
+      "category": "ai",
+      "relatedCategories": [
+        "data"
+      ],
+      "level": 1,
+      "type": "article",
+      "space": "study",
+      "durationMinutes": 12,
+      "objectives": [
+        "Rozpoznat možnosti a omezení AI."
+      ],
+      "skills": [
+        "ai-intro-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [],
+      "next": [
+        "ai-shapes"
+      ],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Najde nepodložené tvrzení a navrhne ověření.",
+      "activity": "Porovnat modelové odpovědi a ověřit tvrzení."
+    },
+    {
+      "id": "ai-shapes",
+      "title": "Nauč počítač rozpoznávat tvary",
+      "description": "Rozlišit trénovací a testovací data.",
+      "category": "ai",
+      "relatedCategories": [
+        "data",
+        "graphics"
+      ],
+      "level": 3,
+      "type": "lab",
+      "space": "lab",
+      "durationMinutes": 30,
+      "objectives": [
+        "Rozlišit trénovací a testovací data."
+      ],
+      "skills": [
+        "ai-shapes-skill"
+      ],
+      "assumedSkills": [
+        "Základní procenta"
+      ],
+      "prerequisites": [
+        "ai-intro",
+        "data-table"
+      ],
+      "next": [
+        "graphics-vision"
+      ],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "next",
+      "evidence": "Porovná úspěšnost na dosud neviděných příkladech.",
+      "activity": "Natrénovat jednoduchý lokální klasifikátor na tvarech."
+    },
+    {
+      "id": "hardware-logic",
+      "title": "Logická elektrárna",
+      "description": "Sestavit jednoduchý obvod z logických hradel.",
+      "category": "hardware",
+      "relatedCategories": [
+        "data",
+        "programming"
+      ],
+      "level": 3,
+      "type": "game",
+      "space": "games",
+      "durationMinutes": 25,
+      "objectives": [
+        "Sestavit jednoduchý obvod z logických hradel."
+      ],
+      "skills": [
+        "hardware-logic-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [
+        "data-binary"
+      ],
+      "next": [
+        "hardware-cpu"
+      ],
+      "related": [],
+      "pathways": [
+        "od-bitu-k-pocitaci"
+      ],
+      "planningStatus": "planned",
+      "priority": "next",
+      "evidence": "Sestaví obvod pro zadané kombinace vstupů.",
+      "activity": "Experimentovat s pravdivostní tabulkou."
+    },
+    {
+      "id": "hardware-cpu",
+      "title": "Postav si procesor",
+      "description": "Propojit sčítačku, registr a jednoduché instrukce.",
+      "category": "hardware",
+      "relatedCategories": [
+        "data",
+        "programming"
+      ],
+      "level": 4,
+      "type": "project",
+      "space": "projects",
+      "durationMinutes": 90,
+      "objectives": [
+        "Propojit sčítačku, registr a jednoduché instrukce."
+      ],
+      "skills": [
+        "hardware-cpu-skill"
+      ],
+      "assumedSkills": [
+        "Základy sčítaček a sekvenčních obvodů"
+      ],
+      "prerequisites": [
+        "hardware-logic"
+      ],
+      "next": [
+        "hardware-virtual"
+      ],
+      "related": [],
+      "pathways": [
+        "od-bitu-k-pocitaci"
+      ],
+      "planningStatus": "planned",
+      "priority": "later",
+      "evidence": "Doloží správné výsledky několika operací.",
+      "activity": "Sestavit model procesoru a krokovat instrukce."
+    },
+    {
+      "id": "hardware-virtual",
+      "title": "Počítač uvnitř počítače",
+      "description": "Navrhnout a ověřit virtuální počítač s vlastní sadou instrukcí.",
+      "category": "hardware",
+      "relatedCategories": [
+        "programming",
+        "data"
+      ],
+      "level": 5,
+      "type": "project",
+      "space": "projects",
+      "durationMinutes": 180,
+      "objectives": [
+        "Navrhnout a ověřit virtuální počítač s vlastní sadou instrukcí."
+      ],
+      "skills": [
+        "hardware-virtual-skill"
+      ],
+      "assumedSkills": [
+        "Pole, datové struktury, testování"
+      ],
+      "prerequisites": [
+        "hardware-cpu",
+        "programming-game"
+      ],
+      "next": [],
+      "related": [],
+      "pathways": [
+        "od-bitu-k-pocitaci"
+      ],
+      "planningStatus": "planned",
+      "priority": "later",
+      "evidence": "Předvede program a testy instrukcí i chybových stavů.",
+      "activity": "Implementovat paměť, CPU a testovací program."
+    },
+    {
+      "id": "software-files",
+      "title": "Kam zmizel můj soubor?",
+      "description": "Rozlišit soubor, složku a příponu.",
+      "category": "software",
+      "relatedCategories": [
+        "data"
+      ],
+      "level": 1,
+      "type": "article",
+      "space": "study",
+      "durationMinutes": 12,
+      "objectives": [
+        "Rozlišit soubor, složku a příponu."
+      ],
+      "skills": [
+        "software-files-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [],
+      "next": [
+        "software-backup"
+      ],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Najde soubor podle cesty a formátu.",
+      "activity": "Uspořádat modelové soubory v simulaci."
+    },
+    {
+      "id": "software-backup",
+      "title": "Záloha není kopie navždy",
+      "description": "Navrhnout jednoduché zálohování a obnovu.",
+      "category": "software",
+      "relatedCategories": [
+        "cybersecurity"
+      ],
+      "level": 2,
+      "type": "tutorial",
+      "space": "workshop",
+      "durationMinutes": 20,
+      "objectives": [
+        "Navrhnout jednoduché zálohování a obnovu."
+      ],
+      "skills": [
+        "software-backup-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [
+        "software-files"
+      ],
+      "next": [],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Vysvětlí rozdíl mezi synchronizací a zálohou.",
+      "activity": "Obnovit modelový soubor ze zálohy."
+    },
+    {
+      "id": "publishing-slide",
+      "title": "Snímek, který něco říká",
+      "description": "Vytvořit čitelný snímek s jedním hlavním sdělením.",
+      "category": "publishing",
+      "relatedCategories": [
+        "graphics"
+      ],
+      "level": 1,
+      "type": "tutorial",
+      "space": "workshop",
+      "durationMinutes": 20,
+      "objectives": [
+        "Vytvořit čitelný snímek s jedním hlavním sdělením."
+      ],
+      "skills": [
+        "publishing-slide-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [],
+      "next": [
+        "publishing-type"
+      ],
+      "related": [
+        "web-first"
+      ],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Výsledný snímek má jasnou hierarchii a zdroj obrázku.",
+      "activity": "Přepracovat přeplněný snímek."
+    },
+    {
+      "id": "publishing-type",
+      "title": "Písmena mají svá pravidla",
+      "description": "Porovnat čitelnost textu při různém řádkování a velikosti.",
+      "category": "publishing",
+      "relatedCategories": [
+        "graphics"
+      ],
+      "level": 2,
+      "type": "lab",
+      "space": "lab",
+      "durationMinutes": 15,
+      "objectives": [
+        "Porovnat čitelnost textu při různém řádkování a velikosti."
+      ],
+      "skills": [
+        "publishing-type-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [
+        "publishing-slide"
+      ],
+      "next": [],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Zdůvodní volbu čitelného nastavení.",
+      "activity": "Měnit typografické parametry."
+    },
+    {
+      "id": "software-tip",
+      "title": "Zkratky, které šetří klikání",
+      "description": "Použít základní klávesové zkratky pro kopírování a hledání.",
+      "category": "software",
+      "relatedCategories": [],
+      "level": 1,
+      "type": "tip",
+      "space": "ideas",
+      "durationMinutes": 5,
+      "objectives": [
+        "Použít základní klávesové zkratky pro kopírování a hledání."
+      ],
+      "skills": [
+        "software-tip-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [],
+      "next": [],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Samostatně provede kopírování a vyhledání.",
+      "activity": "Vyzkoušet operace v modelovém editoru."
+    },
+    {
+      "id": "data-crypt",
+      "title": "Kolik informací se vejde do jediného bitu?",
+      "description": "Rozlišit počet stavů a množství informace v jednoduchém modelu.",
+      "category": "data",
+      "relatedCategories": [],
+      "level": 2,
+      "type": "article",
+      "space": "crypt",
+      "durationMinutes": 15,
+      "objectives": [
+        "Rozlišit počet stavů a množství informace v jednoduchém modelu."
+      ],
+      "skills": [
+        "data-crypt-skill"
+      ],
+      "assumedSkills": [
+        "Základní pravděpodobnost"
+      ],
+      "prerequisites": [
+        "data-bits"
+      ],
+      "next": [],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Vysvětlí, proč četnost ovlivňuje informační překvapení.",
+      "activity": "Porovnat rovnoměrné a nerovnoměrné příklady."
+    },
+    {
+      "id": "security-escape",
+      "title": "Tajemství šifrovaného archivu",
+      "description": "Kombinovat převody, jednoduché šifry a kontrolu integrity.",
+      "category": "cybersecurity",
+      "relatedCategories": [
+        "data",
+        "programming"
+      ],
+      "level": 3,
+      "type": "escape-game",
+      "space": "labyrinth",
+      "durationMinutes": 45,
+      "objectives": [
+        "Kombinovat převody, jednoduché šifry a kontrolu integrity."
+      ],
+      "skills": [
+        "security-escape-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [
+        "security-cipher",
+        "data-binary"
+      ],
+      "next": [],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "next",
+      "evidence": "Dokončí příběh a vysvětlí použité principy.",
+      "activity": "Řešit bezpečné fiktivní hádanky s nápovědou."
+    },
+    {
+      "id": "programming-reference",
+      "title": "Tahák prvních programátorských pojmů",
+      "description": "Vyhledat správný význam základních programátorských pojmů.",
+      "category": "programming",
+      "relatedCategories": [],
+      "level": 2,
+      "type": "resource",
+      "space": "library",
+      "durationMinutes": 10,
+      "objectives": [
+        "Vyhledat správný význam základních programátorských pojmů."
+      ],
+      "skills": [
+        "programming-reference-skill"
+      ],
+      "assumedSkills": [],
+      "prerequisites": [
+        "programming-picture"
+      ],
+      "next": [],
+      "related": [],
+      "pathways": [],
+      "planningStatus": "planned",
+      "priority": "foundation",
+      "evidence": "Vybere vhodný příkaz a vysvětlí jeho účel.",
+      "activity": "Používat krátkou příručku při řešení úloh."
+    }
+  ],
+  "pathways": [
+    {
+      "id": "digitalni-barvy",
+      "title": "Svět digitálních barev",
+      "goal": "Od míchání světla k analýze digitálního obrazu.",
+      "steps": [
+        "graphics-rgb",
+        "graphics-pixels",
+        "graphics-filters",
+        "graphics-rasterlab",
+        "graphics-vision"
+      ]
+    },
+    {
+      "id": "od-bitu-k-pocitaci",
+      "title": "Od bitu k počítači",
+      "goal": "Od dvou stavů k programovatelnému virtuálnímu počítači.",
+      "steps": [
+        "data-bits",
+        "data-binary",
+        "hardware-logic",
+        "hardware-cpu",
+        "hardware-virtual"
+      ]
+    }
+  ]
+}

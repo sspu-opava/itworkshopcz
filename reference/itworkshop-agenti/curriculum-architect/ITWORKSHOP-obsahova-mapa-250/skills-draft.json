@@ -1,0 +1,1502 @@
+[
+  {
+    "id": "hardware-inside-skill",
+    "label": "Rozpoznat základní součásti počítače a přiřadit jim funkce.",
+    "topicId": "hardware-inside",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-quiz-skill",
+    "label": "Rozlišit součástky a periferie.",
+    "topicId": "hardware-quiz",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-peripherals-skill",
+    "label": "Rozlišit vstupní a výstupní zařízení podle toku informací.",
+    "topicId": "hardware-peripherals",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-ports-skill",
+    "label": "Rozpoznat běžné konektory a jejich účel.",
+    "topicId": "hardware-ports",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-storage-skill",
+    "label": "Rozlišit úložiště a jeho kapacitu.",
+    "topicId": "hardware-storage",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-devices-skill",
+    "label": "Rozpoznat počítačové systémy v běžných předmětech.",
+    "topicId": "hardware-devices",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-performance-skill",
+    "label": "Rozlišit vliv CPU, RAM a úložiště na různé činnosti.",
+    "topicId": "hardware-performance",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-ram-skill",
+    "label": "Odlišit operační paměť od trvalého úložiště.",
+    "topicId": "hardware-ram",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-drive-skill",
+    "label": "Porovnat princip magnetického a polovodičového úložiště.",
+    "topicId": "hardware-drive",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-gpu-skill",
+    "label": "Rozlišit úlohu CPU a GPU při paralelním zpracování.",
+    "topicId": "hardware-gpu",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-display-skill",
+    "label": "Popsat souvislost pixelů, rozlišení a obnovovací frekvence.",
+    "topicId": "hardware-display",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-sensors-skill",
+    "label": "Popsat roli snímače a převodu měřené veličiny na data.",
+    "topicId": "hardware-sensors",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-energy-skill",
+    "label": "Vypočítat orientační spotřebu z příkonu a doby provozu.",
+    "topicId": "hardware-energy",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-build-skill",
+    "label": "Vybrat kompatibilní součásti v zadaném rozpočtu.",
+    "topicId": "hardware-build",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-logic-skill",
+    "label": "Sestavit jednoduchý obvod z logických hradel.",
+    "topicId": "hardware-logic",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-adder-skill",
+    "label": "Sestavit poloviční a úplnou sčítačku z logických hradel.",
+    "topicId": "hardware-adder",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-memory-skill",
+    "label": "Vysvětlit stav paměťového prvku a roli hodinového signálu.",
+    "topicId": "hardware-memory",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-diagnosis-skill",
+    "label": "Odvodit pravděpodobnou příčinu závady z dostupných příznaků.",
+    "topicId": "hardware-diagnosis",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-cpu-skill",
+    "label": "Propojit sčítačku, registr a jednoduché instrukce.",
+    "topicId": "hardware-cpu",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-benchmark-skill",
+    "label": "Navrhnout férový test výkonu a interpretovat výsledky.",
+    "topicId": "hardware-benchmark",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-embedded-skill",
+    "label": "Navrhnout jednoduchý řídicí systém se snímačem a akčním členem.",
+    "topicId": "hardware-embedded",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-virtual-skill",
+    "label": "Navrhnout a ověřit virtuální počítač s vlastní sadou instrukcí.",
+    "topicId": "hardware-virtual",
+    "status": "draft"
+  },
+  {
+    "id": "hardware-architecture-skill",
+    "label": "Porovnat alternativní architektury na stejné sadě instrukcí.",
+    "topicId": "hardware-architecture",
+    "status": "draft"
+  },
+  {
+    "id": "software-files-skill",
+    "label": "Rozlišit soubor, složku a příponu.",
+    "topicId": "software-files",
+    "status": "draft"
+  },
+  {
+    "id": "software-tip-skill",
+    "label": "Použít základní klávesové zkratky pro kopírování a hledání.",
+    "topicId": "software-tip",
+    "status": "draft"
+  },
+  {
+    "id": "software-os-skill",
+    "label": "Rozlišit operační systém, aplikaci a hardware.",
+    "topicId": "software-os",
+    "status": "draft"
+  },
+  {
+    "id": "software-apps-skill",
+    "label": "Vybrat aplikaci podle úkolu a požadovaného výsledku.",
+    "topicId": "software-apps",
+    "status": "draft"
+  },
+  {
+    "id": "software-paths-skill",
+    "label": "Orientovat se ve stromu složek a cestách.",
+    "topicId": "software-paths",
+    "status": "draft"
+  },
+  {
+    "id": "software-extensions-skill",
+    "label": "Rozpoznat běžné typy souborů a riziko dvojité přípony.",
+    "topicId": "software-extensions",
+    "status": "draft"
+  },
+  {
+    "id": "software-text-skill",
+    "label": "Používat odstavce, nadpisy a seznamy místo ručního formátování.",
+    "topicId": "software-text",
+    "status": "draft"
+  },
+  {
+    "id": "software-backup-skill",
+    "label": "Navrhnout jednoduché zálohování a obnovu.",
+    "topicId": "software-backup",
+    "status": "draft"
+  },
+  {
+    "id": "software-format-skill",
+    "label": "Zvolit formát podle editovatelnosti, kompatibility a účelu.",
+    "topicId": "software-format",
+    "status": "draft"
+  },
+  {
+    "id": "software-install-skill",
+    "label": "Rozpoznat důvěryhodný zdroj aplikace a bezpečně plánovat aktualizaci.",
+    "topicId": "software-install",
+    "status": "draft"
+  },
+  {
+    "id": "software-zip-skill",
+    "label": "Vytvořit archiv a bezpečně rozbalit jeho obsah.",
+    "topicId": "software-zip",
+    "status": "draft"
+  },
+  {
+    "id": "software-cloud-skill",
+    "label": "Odlišit synchronizaci, sdílení a zálohování.",
+    "topicId": "software-cloud",
+    "status": "draft"
+  },
+  {
+    "id": "software-accessibility-skill",
+    "label": "Použít funkce usnadnění přístupu podle situace.",
+    "topicId": "software-accessibility",
+    "status": "draft"
+  },
+  {
+    "id": "software-license-skill",
+    "label": "Rozlišit licenci softwaru, cenu a dostupnost zdrojového kódu.",
+    "topicId": "software-license",
+    "status": "draft"
+  },
+  {
+    "id": "software-process-skill",
+    "label": "Vysvětlit proces, vlákno v základním modelu a přidělování zdrojů.",
+    "topicId": "software-process",
+    "status": "draft"
+  },
+  {
+    "id": "software-permissions-skill",
+    "label": "Vysvětlit oprávnění a princip nejmenších privilegií.",
+    "topicId": "software-permissions",
+    "status": "draft"
+  },
+  {
+    "id": "software-cli-skill",
+    "label": "Použít základní příkazy pro orientaci a práci se soubory.",
+    "topicId": "software-cli",
+    "status": "draft"
+  },
+  {
+    "id": "software-git-skill",
+    "label": "Rozlišit pracovní soubory, commit a historii verzí.",
+    "topicId": "software-git",
+    "status": "draft"
+  },
+  {
+    "id": "software-script-skill",
+    "label": "Automatizovat bezpečné třídění souborů.",
+    "topicId": "software-script",
+    "status": "draft"
+  },
+  {
+    "id": "software-virtual-skill",
+    "label": "Porovnat virtuální stroj a kontejner na úrovni izolace.",
+    "topicId": "software-virtual",
+    "status": "draft"
+  },
+  {
+    "id": "software-automation-skill",
+    "label": "Sestavit reprodukovatelný postup zpracování souborů.",
+    "topicId": "software-automation",
+    "status": "draft"
+  },
+  {
+    "id": "software-workspace-skill",
+    "label": "Navrhnout přenositelné vývojové prostředí s omezenými oprávněními.",
+    "topicId": "software-workspace",
+    "status": "draft"
+  },
+  {
+    "id": "programming-picture-skill",
+    "label": "Změnit příkazy a pozorovat výsledek kreslení.",
+    "topicId": "programming-picture",
+    "status": "draft"
+  },
+  {
+    "id": "programming-sequence-skill",
+    "label": "Sestavit jednoznačnou posloupnost příkazů.",
+    "topicId": "programming-sequence",
+    "status": "draft"
+  },
+  {
+    "id": "programming-events-skill",
+    "label": "Rozpoznat událost a reakci programu.",
+    "topicId": "programming-events",
+    "status": "draft"
+  },
+  {
+    "id": "programming-debug-first-skill",
+    "label": "Najít nesprávný krok jednoduchého algoritmu.",
+    "topicId": "programming-debug-first",
+    "status": "draft"
+  },
+  {
+    "id": "programming-pattern-skill",
+    "label": "Rozpoznat opakující se vzor příkazů.",
+    "topicId": "programming-pattern",
+    "status": "draft"
+  },
+  {
+    "id": "programming-basics-skill",
+    "label": "Použít proměnnou, podmínku a cyklus v jednoduchém programu.",
+    "topicId": "programming-basics",
+    "status": "draft"
+  },
+  {
+    "id": "programming-robot-skill",
+    "label": "Sestavit posloupnost příkazů a zkrátit ji cyklem.",
+    "topicId": "programming-robot",
+    "status": "draft"
+  },
+  {
+    "id": "programming-reference-skill",
+    "label": "Vyhledat správný význam základních programátorských pojmů.",
+    "topicId": "programming-reference",
+    "status": "draft"
+  },
+  {
+    "id": "programming-variables-skill",
+    "label": "Vysvětlit proměnnou, přiřazení a změnu hodnoty.",
+    "topicId": "programming-variables",
+    "status": "draft"
+  },
+  {
+    "id": "programming-condition-skill",
+    "label": "Použít podmínku a logické větvení.",
+    "topicId": "programming-condition",
+    "status": "draft"
+  },
+  {
+    "id": "programming-loops-skill",
+    "label": "Rozlišit cyklus s počtem opakování a cyklus s podmínkou.",
+    "topicId": "programming-loops",
+    "status": "draft"
+  },
+  {
+    "id": "programming-functions-skill",
+    "label": "Definovat funkci s parametrem a návratovou hodnotou.",
+    "topicId": "programming-functions",
+    "status": "draft"
+  },
+  {
+    "id": "programming-input-skill",
+    "label": "Zpracovat vstup, převést hodnotu a ověřit její platnost.",
+    "topicId": "programming-input",
+    "status": "draft"
+  },
+  {
+    "id": "programming-coordinates-skill",
+    "label": "Použít souřadnice, posun a rychlost v jednoduché animaci.",
+    "topicId": "programming-coordinates",
+    "status": "draft"
+  },
+  {
+    "id": "programming-game-skill",
+    "label": "Propojit stav, vstup, pohyb a kolize.",
+    "topicId": "programming-game",
+    "status": "draft"
+  },
+  {
+    "id": "programming-arrays-skill",
+    "label": "Použít pole, indexy a průchod prvky.",
+    "topicId": "programming-arrays",
+    "status": "draft"
+  },
+  {
+    "id": "programming-objects-skill",
+    "label": "Modelovat objekty a kolekce objektů.",
+    "topicId": "programming-objects",
+    "status": "draft"
+  },
+  {
+    "id": "programming-search-skill",
+    "label": "Porovnat sekvenční a binární vyhledávání.",
+    "topicId": "programming-search",
+    "status": "draft"
+  },
+  {
+    "id": "programming-sort-skill",
+    "label": "Vysvětlit princip jednoduchých metod třídění.",
+    "topicId": "programming-sort",
+    "status": "draft"
+  },
+  {
+    "id": "programming-testing-skill",
+    "label": "Navrhnout běžné, hraniční a neplatné testovací vstupy.",
+    "topicId": "programming-testing",
+    "status": "draft"
+  },
+  {
+    "id": "programming-state-skill",
+    "label": "Modelovat stav aplikace a přechody mezi stavy.",
+    "topicId": "programming-state",
+    "status": "draft"
+  },
+  {
+    "id": "programming-maze-skill",
+    "label": "Kombinovat větvení, cykly a dekompozici úlohy.",
+    "topicId": "programming-maze",
+    "status": "draft"
+  },
+  {
+    "id": "programming-oop-skill",
+    "label": "Navrhnout třídu s vlastnostmi a metodami.",
+    "topicId": "programming-oop",
+    "status": "draft"
+  },
+  {
+    "id": "programming-structures-skill",
+    "label": "Zvolit datovou strukturu podle požadovaných operací.",
+    "topicId": "programming-structures",
+    "status": "draft"
+  },
+  {
+    "id": "programming-simulation-skill",
+    "label": "Implementovat jednoduchou diskrétní simulaci a analyzovat její výstup.",
+    "topicId": "programming-simulation",
+    "status": "draft"
+  },
+  {
+    "id": "programming-algorithm-skill",
+    "label": "Implementovat a otestovat průchod grafem a hledání nejkratší cesty v neohodnoceném grafu.",
+    "topicId": "programming-algorithm",
+    "status": "draft"
+  },
+  {
+    "id": "programming-architecture-skill",
+    "label": "Rozdělit komplexnější aplikaci do nezávislých modulů s testovatelným rozhraním.",
+    "topicId": "programming-architecture",
+    "status": "draft"
+  },
+  {
+    "id": "programming-optimization-skill",
+    "label": "Vyhodnotit časovou a paměťovou složitost a optimalizovat na základě měření.",
+    "topicId": "programming-optimization",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-rgb-skill",
+    "label": "Namíchat barvy aditivním skládáním RGB.",
+    "topicId": "graphics-rgb",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-paint-skill",
+    "label": "Používat základní kreslicí nástroje a ukládat výsledek.",
+    "topicId": "graphics-paint",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-shapes-skill",
+    "label": "Rozpoznat základní geometrické tvary ve složené ilustraci.",
+    "topicId": "graphics-shapes",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-resolution-skill",
+    "label": "Rozlišit zvětšení obrazu a počet obrazových bodů.",
+    "topicId": "graphics-resolution",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-pixels-skill",
+    "label": "Vysvětlit pixel, rozlišení a základní barevnou hloubku.",
+    "topicId": "graphics-pixels",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-svg-skill",
+    "label": "Vytvořit jednoduchou vektorovou kompozici.",
+    "topicId": "graphics-svg",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-formats-skill",
+    "label": "Vybrat grafický formát podle obsahu a požadavků.",
+    "topicId": "graphics-formats",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-transparency-skill",
+    "label": "Vysvětlit alfa kanál a skládání vrstev.",
+    "topicId": "graphics-transparency",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-cmyk-skill",
+    "label": "Rozlišit aditivní a subtraktivní skládání barev.",
+    "topicId": "graphics-cmyk",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-contrast-skill",
+    "label": "Posoudit čitelnost textu vůči pozadí.",
+    "topicId": "graphics-contrast",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-depth-skill",
+    "label": "Vysvětlit barevnou hloubku a počet možných hodnot.",
+    "topicId": "graphics-depth",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-filters-skill",
+    "label": "Vysvětlit a implementovat jednoduché úpravy pixelů.",
+    "topicId": "graphics-filters",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-bezier-skill",
+    "label": "Vysvětlit vliv řídicích bodů na Bézierovu křivku.",
+    "topicId": "graphics-bezier",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-hsv-skill",
+    "label": "Rozlišit vlastnosti HSV a jejich vztah k RGB.",
+    "topicId": "graphics-hsv",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-compression-skill",
+    "label": "Porovnat ztrátovou a bezeztrátovou kompresi obrazu.",
+    "topicId": "graphics-compression",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-pixelart-skill",
+    "label": "Navrhnout editor pixelartové mřížky s exportem.",
+    "topicId": "graphics-pixelart",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-transform-skill",
+    "label": "Skládat geometrické transformace a rozpoznat význam jejich pořadí.",
+    "topicId": "graphics-transform",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-rasterlab-skill",
+    "label": "Navrhnout editor s několika obrazovými filtry.",
+    "topicId": "graphics-rasterlab",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-3d-skill",
+    "label": "Vytvořit jednoduchý 3D model s materiálem a kamerou.",
+    "topicId": "graphics-3d",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-generative-skill",
+    "label": "Vytvořit parametrickou kompozici s opakovatelnou náhodou.",
+    "topicId": "graphics-generative",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-vision-skill",
+    "label": "Vyhodnotit algoritmus analýzy obrazu na testovacích datech.",
+    "topicId": "graphics-vision",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-render-skill",
+    "label": "Porovnat vliv geometrie, materiálu a světla na render i náročnost.",
+    "topicId": "graphics-render",
+    "status": "draft"
+  },
+  {
+    "id": "graphics-shaders-skill",
+    "label": "Navrhnout procedurální obrazový efekt na základě souřadnic pixelů.",
+    "topicId": "graphics-shaders",
+    "status": "draft"
+  },
+  {
+    "id": "networks-internet-skill",
+    "label": "Rozlišit Wi-Fi, místní síť, internet a web.",
+    "topicId": "networks-internet",
+    "status": "draft"
+  },
+  {
+    "id": "networks-devices-skill",
+    "label": "Rozpoznat router, switch, přístupový bod a koncové zařízení.",
+    "topicId": "networks-devices",
+    "status": "draft"
+  },
+  {
+    "id": "networks-wifi-skill",
+    "label": "Rozpoznat vliv vzdálenosti a překážek na bezdrátové spojení.",
+    "topicId": "networks-wifi",
+    "status": "draft"
+  },
+  {
+    "id": "networks-online-skill",
+    "label": "Rozlišit infrastrukturu internetu a služby nad ní.",
+    "topicId": "networks-online",
+    "status": "draft"
+  },
+  {
+    "id": "networks-speed-skill",
+    "label": "Rozlišit rychlost přenosu a velikost souboru.",
+    "topicId": "networks-speed",
+    "status": "draft"
+  },
+  {
+    "id": "networks-packet-skill",
+    "label": "Vysvětlit základní přenos dat po síti.",
+    "topicId": "networks-packet",
+    "status": "draft"
+  },
+  {
+    "id": "networks-address-skill",
+    "label": "Vysvětlit úlohu IP adresy a lokálního směrování.",
+    "topicId": "networks-address",
+    "status": "draft"
+  },
+  {
+    "id": "networks-dns-skill",
+    "label": "Vysvětlit převod doménového jména na adresu pomocí DNS.",
+    "topicId": "networks-dns",
+    "status": "draft"
+  },
+  {
+    "id": "networks-http-skill",
+    "label": "Rozpoznat základní části HTTP požadavku a odpovědi.",
+    "topicId": "networks-http",
+    "status": "draft"
+  },
+  {
+    "id": "networks-latency-skill",
+    "label": "Rozlišit propustnost, latenci a ztrátovost.",
+    "topicId": "networks-latency",
+    "status": "draft"
+  },
+  {
+    "id": "networks-topology-skill",
+    "label": "Porovnat hvězdicovou, řetězovou a síťovou topologii.",
+    "topicId": "networks-topology",
+    "status": "draft"
+  },
+  {
+    "id": "networks-routing-skill",
+    "label": "Vysvětlit výběr cesty v síti podle jednoduché metriky.",
+    "topicId": "networks-routing",
+    "status": "draft"
+  },
+  {
+    "id": "networks-tcp-skill",
+    "label": "Porovnat model spolehlivého přenosu a přenosu bez potvrzení.",
+    "topicId": "networks-tcp",
+    "status": "draft"
+  },
+  {
+    "id": "networks-layers-skill",
+    "label": "Popsat zjednodušené vrstvy TCP/IP a zapouzdření.",
+    "topicId": "networks-layers",
+    "status": "draft"
+  },
+  {
+    "id": "networks-subnet-skill",
+    "label": "Určit síťovou část IPv4 adresy pomocí jednoduché masky.",
+    "topicId": "networks-subnet",
+    "status": "draft"
+  },
+  {
+    "id": "networks-escape-skill",
+    "label": "Diagnostikovat modelovou poruchu přenosu od sítě po aplikaci.",
+    "topicId": "networks-escape",
+    "status": "draft"
+  },
+  {
+    "id": "networks-packet-runner-skill",
+    "label": "Implementovat simulaci paketů, front a poruch spojů.",
+    "topicId": "networks-packet-runner",
+    "status": "draft"
+  },
+  {
+    "id": "networks-analysis-skill",
+    "label": "Interpretovat připravený anonymní záznam síťového provozu.",
+    "topicId": "networks-analysis",
+    "status": "draft"
+  },
+  {
+    "id": "networks-design-skill",
+    "label": "Navrhnout logické členění sítě a základní izolaci zařízení.",
+    "topicId": "networks-design",
+    "status": "draft"
+  },
+  {
+    "id": "networks-iot-skill",
+    "label": "Navrhnout přenos měřených hodnot do jednoduché aplikace.",
+    "topicId": "networks-iot",
+    "status": "draft"
+  },
+  {
+    "id": "networks-resilience-skill",
+    "label": "Vyhodnotit odolnost alternativních topologií a pravidel směrování.",
+    "topicId": "networks-resilience",
+    "status": "draft"
+  },
+  {
+    "id": "networks-distributed-skill",
+    "label": "Navrhnout model distribuované služby s ošetřením chyb a opakování.",
+    "topicId": "networks-distributed",
+    "status": "draft"
+  },
+  {
+    "id": "security-passwords-skill",
+    "label": "Rozlišit vhodné strategie tvorby a správy hesel.",
+    "topicId": "security-passwords",
+    "status": "draft"
+  },
+  {
+    "id": "security-privacy-skill",
+    "label": "Rozpoznat osobní údaje a rozhodovat o jejich sdílení.",
+    "topicId": "security-privacy",
+    "status": "draft"
+  },
+  {
+    "id": "security-updates-skill",
+    "label": "Pochopit význam bezpečnostních aktualizací.",
+    "topicId": "security-updates",
+    "status": "draft"
+  },
+  {
+    "id": "security-help-skill",
+    "label": "Rozpoznat škodlivé chování a možnosti získání pomoci.",
+    "topicId": "security-help",
+    "status": "draft"
+  },
+  {
+    "id": "security-footprint-skill",
+    "label": "Popsat, jak mohou různé online činnosti zanechat digitální stopu.",
+    "topicId": "security-footprint",
+    "status": "draft"
+  },
+  {
+    "id": "security-links-skill",
+    "label": "Rozpoznat doménu a varovné znaky podezřelého odkazu.",
+    "topicId": "security-links",
+    "status": "draft"
+  },
+  {
+    "id": "security-phishing-skill",
+    "label": "Rozpoznat varovné signály a ověřit podezřelou zprávu.",
+    "topicId": "security-phishing",
+    "status": "draft"
+  },
+  {
+    "id": "security-mfa-skill",
+    "label": "Rozlišit heslo, další faktor a přístupový klíč v základním modelu.",
+    "topicId": "security-mfa",
+    "status": "draft"
+  },
+  {
+    "id": "security-malware-skill",
+    "label": "Rozlišit běžné kategorie škodlivého softwaru a prevenci.",
+    "topicId": "security-malware",
+    "status": "draft"
+  },
+  {
+    "id": "security-recovery-skill",
+    "label": "Navrhnout obnovu po ztrátě dat nebo incidentu.",
+    "topicId": "security-recovery",
+    "status": "draft"
+  },
+  {
+    "id": "security-sharing-skill",
+    "label": "Nastavit sdílení podle rozsahu a účelu přístupu.",
+    "topicId": "security-sharing",
+    "status": "draft"
+  },
+  {
+    "id": "security-trust-skill",
+    "label": "Ověřovat požadavky na platbu, údaje nebo přístup nezávislým kanálem.",
+    "topicId": "security-trust",
+    "status": "draft"
+  },
+  {
+    "id": "security-cipher-skill",
+    "label": "Odlišit kódování, šifrování a hashování.",
+    "topicId": "security-cipher",
+    "status": "draft"
+  },
+  {
+    "id": "security-escape-skill",
+    "label": "Kombinovat převody, jednoduché šifry a kontrolu integrity.",
+    "topicId": "security-escape",
+    "status": "draft"
+  },
+  {
+    "id": "security-access-skill",
+    "label": "Rozlišit autentizaci a autorizaci a navrhnout role.",
+    "topicId": "security-access",
+    "status": "draft"
+  },
+  {
+    "id": "security-hash-skill",
+    "label": "Odlišit hash, kontrolní součet a šifrování.",
+    "topicId": "security-hash",
+    "status": "draft"
+  },
+  {
+    "id": "security-keys-skill",
+    "label": "Rozlišit symetrické a asymetrické šifrování.",
+    "topicId": "security-keys",
+    "status": "draft"
+  },
+  {
+    "id": "security-signature-skill",
+    "label": "Vysvětlit digitální podpis a ověřování integrity a původu.",
+    "topicId": "security-signature",
+    "status": "draft"
+  },
+  {
+    "id": "security-https-skill",
+    "label": "Popsat účel TLS a hranice důvěry v HTTPS.",
+    "topicId": "security-https",
+    "status": "draft"
+  },
+  {
+    "id": "security-log-skill",
+    "label": "Interpretovat fiktivní protokol a rekonstruovat bezpečnou časovou osu.",
+    "topicId": "security-log",
+    "status": "draft"
+  },
+  {
+    "id": "security-development-skill",
+    "label": "Navrhnout validaci vstupů, omezená oprávnění a bezpečné zobrazení dat.",
+    "topicId": "security-development",
+    "status": "draft"
+  },
+  {
+    "id": "security-threats-skill",
+    "label": "Identifikovat aktiva, hrozby a přiměřená obranná opatření.",
+    "topicId": "security-threats",
+    "status": "draft"
+  },
+  {
+    "id": "security-data-protection-skill",
+    "label": "Navrhnout minimalizaci dat a bezpečný životní cyklus informací.",
+    "topicId": "security-data-protection",
+    "status": "draft"
+  },
+  {
+    "id": "security-audit-skill",
+    "label": "Provést obranný audit modelového systému a prioritizovat nápravu.",
+    "topicId": "security-audit",
+    "status": "draft"
+  },
+  {
+    "id": "security-architecture-skill",
+    "label": "Integrovat ochranu dat, správu tajemství, oprávnění a obnovu.",
+    "topicId": "security-architecture",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-slide-skill",
+    "label": "Vytvořit čitelný snímek s jedním hlavním sdělením.",
+    "topicId": "publishing-slide",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-audience-skill",
+    "label": "Přizpůsobit sdělení cílové skupině a účelu.",
+    "topicId": "publishing-audience",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-sources-skill",
+    "label": "Uvádět zdroj a rozlišit vlastní a převzatý materiál.",
+    "topicId": "publishing-sources",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-layout-skill",
+    "label": "Rozpoznat vizuální hierarchii a přehledné rozmístění.",
+    "topicId": "publishing-layout",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-speaking-skill",
+    "label": "Rozlišit vizuální oporu a mluvený výklad.",
+    "topicId": "publishing-speaking",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-checklist-skill",
+    "label": "Použít kontrolní seznam čitelnosti, zdrojů a pravopisu.",
+    "topicId": "publishing-checklist",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-type-skill",
+    "label": "Porovnat čitelnost textu při různém řádkování a velikosti.",
+    "topicId": "publishing-type",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-grid-skill",
+    "label": "Používat zarovnání, rastr a mezery.",
+    "topicId": "publishing-grid",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-licences-skill",
+    "label": "Rozlišit autorské právo, licenci a podmínky uvedení zdroje.",
+    "topicId": "publishing-licences",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-story-skill",
+    "label": "Uspořádat argument či vysvětlení do srozumitelné posloupnosti.",
+    "topicId": "publishing-story",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-accessibility-skill",
+    "label": "Uplatnit kontrast, alternativní text a čitelné popisky.",
+    "topicId": "publishing-accessibility",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-pdf-skill",
+    "label": "Zvolit správný export a ověřit čitelnost dokumentu.",
+    "topicId": "publishing-pdf",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-infographic-skill",
+    "label": "Převést ověřená data či proces do srozumitelné infografiky.",
+    "topicId": "publishing-infographic",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-media-literacy-skill",
+    "label": "Rozpoznat zavádějící výřez, graf a chybějící kontext.",
+    "topicId": "publishing-media-literacy",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-interactive-skill",
+    "label": "Navrhnout větvenou interaktivní prezentaci s jasnou navigací.",
+    "topicId": "publishing-interactive",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-report-skill",
+    "label": "Sestavit strukturovaný dokument s tabulkou, grafem a citacemi.",
+    "topicId": "publishing-report",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-multimedia-skill",
+    "label": "Navrhnout přístupnou publikaci kombinující text, obraz a zvuk.",
+    "topicId": "publishing-multimedia",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-brand-skill",
+    "label": "Navrhnout opakovatelný vizuální systém pro malý projekt.",
+    "topicId": "publishing-brand",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-system-skill",
+    "label": "Navrhnout a ověřit modulární vzdělávací publikační web.",
+    "topicId": "publishing-system",
+    "status": "draft"
+  },
+  {
+    "id": "publishing-editorial-skill",
+    "label": "Navrhnout redakční workflow s revizemi, licencemi a kontrolami.",
+    "topicId": "publishing-editorial",
+    "status": "draft"
+  },
+  {
+    "id": "data-bits-skill",
+    "label": "Vysvětlit, jak dva stavy reprezentují informace.",
+    "topicId": "data-bits",
+    "status": "draft"
+  },
+  {
+    "id": "data-units-skill",
+    "label": "Rozlišit bit, bajt a běžné jednotky velikosti dat.",
+    "topicId": "data-units",
+    "status": "draft"
+  },
+  {
+    "id": "data-information-skill",
+    "label": "Odlišit údaj, kontext a interpretaci.",
+    "topicId": "data-information",
+    "status": "draft"
+  },
+  {
+    "id": "data-patterns-skill",
+    "label": "Rozpoznat opakování a jednoduché pravidlo v datech.",
+    "topicId": "data-patterns",
+    "status": "draft"
+  },
+  {
+    "id": "data-collection-skill",
+    "label": "Navrhnout jednoduchou neosobní otázku a zaznamenat odpovědi.",
+    "topicId": "data-collection",
+    "status": "draft"
+  },
+  {
+    "id": "data-binary-skill",
+    "label": "Převádět čtyřbitová čísla mezi dvěma soustavami.",
+    "topicId": "data-binary",
+    "status": "draft"
+  },
+  {
+    "id": "data-table-skill",
+    "label": "Vyvodit jednoduchou informaci z tabulky a grafu.",
+    "topicId": "data-table",
+    "status": "draft"
+  },
+  {
+    "id": "data-crypt-skill",
+    "label": "Rozlišit počet stavů a množství informace v jednoduchém modelu.",
+    "topicId": "data-crypt",
+    "status": "draft"
+  },
+  {
+    "id": "data-filter-skill",
+    "label": "Použít řazení a filtrování tabulkových údajů.",
+    "topicId": "data-filter",
+    "status": "draft"
+  },
+  {
+    "id": "data-formulas-skill",
+    "label": "Použít vzorec a relativní odkazy v tabulkovém procesoru.",
+    "topicId": "data-formulas",
+    "status": "draft"
+  },
+  {
+    "id": "data-charts-skill",
+    "label": "Zvolit typ grafu podle otázky a druhu dat.",
+    "topicId": "data-charts",
+    "status": "draft"
+  },
+  {
+    "id": "data-hex-skill",
+    "label": "Převádět malé hodnoty mezi binární a hexadecimální soustavou.",
+    "topicId": "data-hex",
+    "status": "draft"
+  },
+  {
+    "id": "data-text-skill",
+    "label": "Rozlišit znak, kódový bod a kódování bajtů.",
+    "topicId": "data-text",
+    "status": "draft"
+  },
+  {
+    "id": "data-model-skill",
+    "label": "Modelovat vztahy pomocí schématu a jednoduchého grafu.",
+    "topicId": "data-model",
+    "status": "draft"
+  },
+  {
+    "id": "data-detective-skill",
+    "label": "Odhalit chyby v datech a vyvodit podložené závěry.",
+    "topicId": "data-detective",
+    "status": "draft"
+  },
+  {
+    "id": "data-formats-skill",
+    "label": "Rozlišit tabulkový a hierarchický formát dat.",
+    "topicId": "data-formats",
+    "status": "draft"
+  },
+  {
+    "id": "data-statistics-skill",
+    "label": "Porovnat průměr, medián a variabilitu hodnot.",
+    "topicId": "data-statistics",
+    "status": "draft"
+  },
+  {
+    "id": "data-cleaning-skill",
+    "label": "Rozpoznat chybějící, duplicitní a neplatná data.",
+    "topicId": "data-cleaning",
+    "status": "draft"
+  },
+  {
+    "id": "data-compression-skill",
+    "label": "Vysvětlit princip bezeztrátové komprese na jednoduchém kódu.",
+    "topicId": "data-compression",
+    "status": "draft"
+  },
+  {
+    "id": "data-database-skill",
+    "label": "Rozlišit entitu, záznam, atribut a klíč v relačním modelu.",
+    "topicId": "data-database",
+    "status": "draft"
+  },
+  {
+    "id": "data-sql-skill",
+    "label": "Použít SELECT, WHERE a ORDER BY nad cvičnou databází.",
+    "topicId": "data-sql",
+    "status": "draft"
+  },
+  {
+    "id": "data-relations-skill",
+    "label": "Navrhnout relace a omezit nežádoucí redundanci.",
+    "topicId": "data-relations",
+    "status": "draft"
+  },
+  {
+    "id": "data-weather-skill",
+    "label": "Zpracovat časovou řadu měření a publikovat srozumitelný přehled.",
+    "topicId": "data-weather",
+    "status": "draft"
+  },
+  {
+    "id": "data-visualization-skill",
+    "label": "Navrhnout vizualizaci odpovídající analytické otázce.",
+    "topicId": "data-visualization",
+    "status": "draft"
+  },
+  {
+    "id": "data-pipeline-skill",
+    "label": "Navrhnout reprodukovatelnou pipeline validace, transformace a analýzy.",
+    "topicId": "data-pipeline",
+    "status": "draft"
+  },
+  {
+    "id": "data-evaluation-skill",
+    "label": "Vyhodnotit nejistotu a alternativní vysvětlení analytických výsledků.",
+    "topicId": "data-evaluation",
+    "status": "draft"
+  },
+  {
+    "id": "ai-intro-skill",
+    "label": "Rozpoznat možnosti a omezení AI.",
+    "topicId": "ai-intro",
+    "status": "draft"
+  },
+  {
+    "id": "ai-everyday-skill",
+    "label": "Rozlišit příklady systémů využívajících AI a běžnou automatizaci.",
+    "topicId": "ai-everyday",
+    "status": "draft"
+  },
+  {
+    "id": "ai-answers-skill",
+    "label": "Rozpoznat potřebu ověřovat výstupy generativní AI.",
+    "topicId": "ai-answers",
+    "status": "draft"
+  },
+  {
+    "id": "ai-privacy-skill",
+    "label": "Rozpoznat citlivé údaje nevhodné pro zadávání AI.",
+    "topicId": "ai-privacy",
+    "status": "draft"
+  },
+  {
+    "id": "ai-prompts-skill",
+    "label": "Formulovat cíl, kontext a požadovaný formát výstupu.",
+    "topicId": "ai-prompts",
+    "status": "draft"
+  },
+  {
+    "id": "ai-image-skill",
+    "label": "Vysvětlit základní princip zadávání obrazové generace a její limity.",
+    "topicId": "ai-image",
+    "status": "draft"
+  },
+  {
+    "id": "ai-recommendation-skill",
+    "label": "Popsat základní princip doporučování podle podobnosti a chování.",
+    "topicId": "ai-recommendation",
+    "status": "draft"
+  },
+  {
+    "id": "ai-ethics-skill",
+    "label": "Rozpoznat rizika automatizovaného rozhodování a odpovědnost člověka.",
+    "topicId": "ai-ethics",
+    "status": "draft"
+  },
+  {
+    "id": "ai-verification-skill",
+    "label": "Ověřovat tvrzení, citace a odkazy z výstupů AI.",
+    "topicId": "ai-verification",
+    "status": "draft"
+  },
+  {
+    "id": "ai-shapes-skill",
+    "label": "Rozlišit trénovací a testovací data.",
+    "topicId": "ai-shapes",
+    "status": "draft"
+  },
+  {
+    "id": "ai-training-skill",
+    "label": "Rozlišit trénovací, validační a testovací data.",
+    "topicId": "ai-training",
+    "status": "draft"
+  },
+  {
+    "id": "ai-classifier-skill",
+    "label": "Vysvětlit klasifikaci pomocí jednoduchých rozhodovacích pravidel.",
+    "topicId": "ai-classifier",
+    "status": "draft"
+  },
+  {
+    "id": "ai-regression-skill",
+    "label": "Popsat predikci číselné hodnoty jednoduchou regresí.",
+    "topicId": "ai-regression",
+    "status": "draft"
+  },
+  {
+    "id": "ai-bias-skill",
+    "label": "Rozpoznat zkreslení vzorku a jeho dopad na klasifikaci.",
+    "topicId": "ai-bias",
+    "status": "draft"
+  },
+  {
+    "id": "ai-evaluation-skill",
+    "label": "Vypočítat úspěšnost a interpretovat jednoduchou matici záměn.",
+    "topicId": "ai-evaluation",
+    "status": "draft"
+  },
+  {
+    "id": "ai-language-skill",
+    "label": "Popsat tokenizaci a predikci dalšího tokenu jako zjednodušený princip LLM.",
+    "topicId": "ai-language",
+    "status": "draft"
+  },
+  {
+    "id": "ai-escape-skill",
+    "label": "Propojit ověřování informací, kvalitu dat a hodnocení modelu.",
+    "topicId": "ai-escape",
+    "status": "draft"
+  },
+  {
+    "id": "ai-neuron-skill",
+    "label": "Vysvětlit vážený součet, práh a základní učení jednoduchého neuronu.",
+    "topicId": "ai-neuron",
+    "status": "draft"
+  },
+  {
+    "id": "ai-api-skill",
+    "label": "Navrhnout integraci AI rozhraní s validací a ochranou soukromí.",
+    "topicId": "ai-api",
+    "status": "draft"
+  },
+  {
+    "id": "ai-model-compare-skill",
+    "label": "Porovnat modely na stejné testovací sadě a vhodných metrikách.",
+    "topicId": "ai-model-compare",
+    "status": "draft"
+  },
+  {
+    "id": "ai-vision-skill",
+    "label": "Navrhnout a vyhodnotit aplikaci rozpoznávající neosobní objekty.",
+    "topicId": "ai-vision",
+    "status": "draft"
+  },
+  {
+    "id": "ai-assistant-skill",
+    "label": "Navrhnout asistenta nad ověřenými dokumenty s kontrolou odpovědí.",
+    "topicId": "ai-assistant",
+    "status": "draft"
+  },
+  {
+    "id": "web-first-skill",
+    "label": "Vytvořit stránku s nadpisem, odstavcem a odkazem.",
+    "topicId": "web-first",
+    "status": "draft"
+  },
+  {
+    "id": "web-browser-skill",
+    "label": "Rozlišit prohlížeč, vyhledávač, stránku a adresu.",
+    "topicId": "web-browser",
+    "status": "draft"
+  },
+  {
+    "id": "web-links-skill",
+    "label": "Popsat hypertext a rozdíl mezi interním a externím odkazem.",
+    "topicId": "web-links",
+    "status": "draft"
+  },
+  {
+    "id": "web-html-skill",
+    "label": "Používat základní sémantické HTML prvky.",
+    "topicId": "web-html",
+    "status": "draft"
+  },
+  {
+    "id": "web-access-first-skill",
+    "label": "Rozpoznat přínos klávesnice a čitelné struktury webu.",
+    "topicId": "web-access-first",
+    "status": "draft"
+  },
+  {
+    "id": "web-css-skill",
+    "label": "Oddělit strukturu HTML od prezentace CSS.",
+    "topicId": "web-css",
+    "status": "draft"
+  },
+  {
+    "id": "web-box-skill",
+    "label": "Popsat box model a rozlišit padding, border a margin.",
+    "topicId": "web-box",
+    "status": "draft"
+  },
+  {
+    "id": "web-responsive-skill",
+    "label": "Vytvořit flexibilní rozložení reagující na dostupnou šířku.",
+    "topicId": "web-responsive",
+    "status": "draft"
+  },
+  {
+    "id": "web-media-skill",
+    "label": "Vložit média s přístupnou alternativou a správnou cestou.",
+    "topicId": "web-media",
+    "status": "draft"
+  },
+  {
+    "id": "web-inspector-skill",
+    "label": "Používat nástroje prohlížeče k inspekci struktury a stylů vlastní stránky.",
+    "topicId": "web-inspector",
+    "status": "draft"
+  },
+  {
+    "id": "web-dom-skill",
+    "label": "Měnit DOM na základě události a stavu aplikace.",
+    "topicId": "web-dom",
+    "status": "draft"
+  },
+  {
+    "id": "web-forms-skill",
+    "label": "Vytvořit přístupný formulář s validací a vysvětlením chyb.",
+    "topicId": "web-forms",
+    "status": "draft"
+  },
+  {
+    "id": "web-api-skill",
+    "label": "Načítat JSON a zpracovat úspěch i selhání požadavku.",
+    "topicId": "web-api",
+    "status": "draft"
+  },
+  {
+    "id": "web-canvas-skill",
+    "label": "Kreslit na Canvas a převádět souřadnice vstupu.",
+    "topicId": "web-canvas",
+    "status": "draft"
+  },
+  {
+    "id": "web-state-skill",
+    "label": "Rozlišit stav v paměti, lokální uložení a serverová data.",
+    "topicId": "web-state",
+    "status": "draft"
+  },
+  {
+    "id": "web-portfolio-skill",
+    "label": "Sestavit přístupnou galerii z fiktivních nebo vlastních neosobních děl.",
+    "topicId": "web-portfolio",
+    "status": "draft"
+  },
+  {
+    "id": "web-typescript-skill",
+    "label": "Použít TypeScript pro typování dat a rozhraní.",
+    "topicId": "web-typescript",
+    "status": "draft"
+  },
+  {
+    "id": "web-components-skill",
+    "label": "Navrhnout znovupoužitelnou webovou komponentu s nezávislými instancemi.",
+    "topicId": "web-components",
+    "status": "draft"
+  },
+  {
+    "id": "web-deployment-skill",
+    "label": "Připravit statický build a bezpečný postup nasazení.",
+    "topicId": "web-deployment",
+    "status": "draft"
+  },
+  {
+    "id": "web-testing-skill",
+    "label": "Testovat rozhraní, klávesnici, chybové stavy a různé viewporty.",
+    "topicId": "web-testing",
+    "status": "draft"
+  },
+  {
+    "id": "web-serverless-skill",
+    "label": "Navrhnout statický frontend s volitelným serverless API.",
+    "topicId": "web-serverless",
+    "status": "draft"
+  },
+  {
+    "id": "web-architecture-skill",
+    "label": "Navrhnout modulární web s validovaným obsahem a automatickými kontrolami.",
+    "topicId": "web-architecture",
+    "status": "draft"
+  },
+  {
+    "id": "multimedia-photo-skill",
+    "label": "Popsat cestu světla přes objektiv a snímač k obrazovým datům.",
+    "topicId": "multimedia-photo",
+    "status": "draft"
+  },
+  {
+    "id": "multimedia-audio-skill",
+    "label": "Rozpoznat zvuk jako mechanické vlnění a změny tlaku.",
+    "topicId": "multimedia-audio",
+    "status": "draft"
+  },
+  {
+    "id": "multimedia-video-skill",
+    "label": "Vysvětlit princip snímků a vnímaného pohybu.",
+    "topicId": "multimedia-video",
+    "status": "draft"
+  },
+  {
+    "id": "multimedia-record-skill",
+    "label": "Zaznamenat nebo vybrat krátký neosobní zvuk a upravit jeho délku.",
+    "topicId": "multimedia-record",
+    "status": "draft"
+  },
+  {
+    "id": "multimedia-sound-skill",
+    "label": "Rozlišit frekvenci, amplitudu a vzorkování zvuku.",
+    "topicId": "multimedia-sound",
+    "status": "draft"
+  },
+  {
+    "id": "multimedia-sampling-skill",
+    "label": "Rozlišit vzorkování a kvantování signálu.",
+    "topicId": "multimedia-sampling",
+    "status": "draft"
+  },
+  {
+    "id": "multimedia-formats-skill",
+    "label": "Rozlišit kontejner, kodek a formát souboru v základních příkladech.",
+    "topicId": "multimedia-formats",
+    "status": "draft"
+  },
+  {
+    "id": "multimedia-edit-skill",
+    "label": "Sestavit krátkou multimediální sekvenci a zachovat zdrojové soubory.",
+    "topicId": "multimedia-edit",
+    "status": "draft"
+  },
+  {
+    "id": "multimedia-size-skill",
+    "label": "Vypočítat velikost nekomprimovaného PCM zvuku.",
+    "topicId": "multimedia-size",
+    "status": "draft"
+  },
+  {
+    "id": "multimedia-spectrum-skill",
+    "label": "Vysvětlit rozdíl mezi časovým průběhem a frekvenčním spektrem.",
+    "topicId": "multimedia-spectrum",
+    "status": "draft"
+  },
+  {
+    "id": "multimedia-codecs-skill",
+    "label": "Rozlišit ztrátové kódování a využití opakování v čase.",
+    "topicId": "multimedia-codecs",
+    "status": "draft"
+  },
+  {
+    "id": "multimedia-animation-skill",
+    "label": "Vysvětlit interpolaci mezi klíčovými snímky a vytvořit jednoduchý pohyb.",
+    "topicId": "multimedia-animation",
+    "status": "draft"
+  },
+  {
+    "id": "multimedia-access-skill",
+    "label": "Připravit titulky, přepis a srozumitelnou multimediální prezentaci.",
+    "topicId": "multimedia-access",
+    "status": "draft"
+  },
+  {
+    "id": "multimedia-synthesis-skill",
+    "label": "Navrhnout syntézu tónu s parametry frekvence a obálky.",
+    "topicId": "multimedia-synthesis",
+    "status": "draft"
+  },
+  {
+    "id": "multimedia-production-skill",
+    "label": "Vytvořit krátké vysvětlující video s promyšleným scénářem.",
+    "topicId": "multimedia-production",
+    "status": "draft"
+  },
+  {
+    "id": "multimedia-dsp-skill",
+    "label": "Implementovat jednoduchý digitální filtr a porovnat jeho účinek na signál.",
+    "topicId": "multimedia-dsp",
+    "status": "draft"
+  },
+  {
+    "id": "multimedia-pipeline-skill",
+    "label": "Navrhnout automatizované zpracování médií s různými výstupy.",
+    "topicId": "multimedia-pipeline",
+    "status": "draft"
+  }
+]

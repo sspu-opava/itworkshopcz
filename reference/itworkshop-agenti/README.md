@@ -1,10 +1,10 @@
-# ITWORKSHOP – balík agentů 1.3
+# ITWORKSHOP – balík agentů 1.4
 
-Pět samostatných instrukční agenty se společnými grafickými zdroji. Nejedná se o nainstalované GPT ani běžící službu.
+Šest samostatných instrukčních agentů se společnými grafickými zdroji. Nejedná se o nainstalované GPT ani běžící službu.
 
 ## Použití
 - ChatGPT: přilož příslušný soubor AGENTS.md (nebo jeho pojmenovanou samostatnou kopii) a potřebné podklady z assets/ a references/. V zadání vyber agenta, téma a cílovou skupinu. Pro opakované použití ulož podklady do projektu; pro oddělené vlastní GPT vlož text agenta do jejich instrukcí a přidej podklady do znalostí, případně dokument zkrať do limitu rozhraní a celý ponech jako znalostní soubor. Pro generování a ověřování souborů je potřeba dostupné prostředí pro kód a případně prohlížeč. ZIP rozbal, pokud jej dané prostředí neumí číst.
-- Codex: rozbal balík do repozitáře a pracuj v quiz-studio/, learning-lab/, game-studio/ visual-studio/ nebo design-system/, kde je vlastní AGENTS.md. V zadání odkaž na sousední assets/ a references/. Alternativně přenes jen požadovaný AGENTS.md do pracovního projektu a doplň potřebné zdroje.
+- Codex: rozbal balík do repozitáře a pracuj v quiz-studio/, learning-lab/, game-studio/ visual-studio/, design-system/ nebo curriculum-architect/, kde je vlastní AGENTS.md. V zadání odkaž na sousední assets/ a references/. Alternativně přenes jen požadovaný AGENTS.md do pracovního projektu a doplň potřebné zdroje.
 
 ## Obsah
 - quiz-studio/AGENTS.md – výukové kvízy a testy.
@@ -21,3 +21,6 @@ Instrukce zahrnují výchozí didaktické parametry, které lze změnit zadání
 
 - design-system/AGENTS.md – správce identity, tokenů, komponent, integrace Astro, auditu a vydání.
 - design-system/spec/ – pracovní tokeny JSON/CSS, inventář SVG, auditní protokol a changelog. Při tvorbě nových materiálů explicitně odkaž na tyto podklady. Původní čtyři AGENTS.md nebyly upraveny.
+
+- curriculum-architect/AGENTS.md – plánování vzdělávacího obsahu, pět úrovní, prostory, znalostní graf, zadání pro autory.
+- curriculum-architect/spec/ – pilotní katalog, koncepce, schéma, validátor a integrační dodatek pro Core. Plány nejsou publikované lekce.

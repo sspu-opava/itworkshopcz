@@ -1,0 +1,15 @@
+---
+import ContentIndexPage from "../../components/content/ContentIndexPage.astro";
+import { asCardItem, getAllContentItems, isStandaloneQuiz, isVisibleContent } from "../../lib/content";
+
+const entries = (await getAllContentItems())
+  .filter((item) => isStandaloneQuiz(item) && isVisibleContent(item))
+  .map(asCardItem);
+---
+
+<ContentIndexPage
+  title="Kvízy"
+  description="Otázky a vysvětlení, které pomáhají ověřit si, čemu už rozumíš."
+  section="Kvízy"
+  items={entries}
+/>

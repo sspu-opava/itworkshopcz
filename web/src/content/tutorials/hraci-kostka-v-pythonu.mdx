@@ -1,0 +1,119 @@
+---
+title: "Jednoduchá aplikace v Pythonu"
+description: "Vytvoř malou aplikaci s grafickým oknem, tlačítkem a náhodným hodem hrací kostkou."
+slug: "hraci-kostka-v-pythonu"
+category: "programming"
+tags: ["Python", "Tkinter", "funkce", "náhodná čísla"]
+level: "beginner"
+durationMinutes: 20
+status: "draft"
+objectives:
+  - "Vytvoříš okno pomocí knihovny Tkinter."
+  - "Použiješ tlačítko a vlastní funkci."
+  - "Vygeneruješ náhodné celé číslo od 1 do 6 včetně."
+related: []
+sources:
+  - title: "Stáhnout Python"
+    url: "https://www.python.org/downloads/"
+    checkedAt: "2026-11-27"
+  - title: "tkinter — Python interface to Tcl/Tk"
+    url: "https://docs.python.org/3/library/tkinter.html"
+    checkedAt: "2026-11-27"
+  - title: "random — Generate pseudo-random numbers"
+    url: "https://docs.python.org/3/library/random.html"
+    checkedAt: "2026-11-27"
+---
+
+import BulletList from "../../components/content/BulletList.astro";
+import Callout from "../../components/content/Callout.astro";
+import CodeBlock from "../../components/content/CodeBlock.astro";
+import StepList from "../../components/content/StepList.astro";
+import Tip from "../../components/content/Tip.astro";
+
+Náhodná čísla jsou základem mnoha her a simulací. V tomto návodu je použiješ k vytvoření malé grafické aplikace, která napodobí hod hrací kostkou.
+
+## Co se naučíš
+
+<BulletList items={[
+  "Vytvořit okno pomocí knihovny Tkinter.",
+  "Připojit tlačítko k vlastní funkci.",
+  "Vygenerovat celé číslo včetně obou krajních hodnot 1 a 6."
+]} />
+
+## 01 / Příprava prostředí
+
+Potřebuješ Python 3 a editor zdrojového kódu. `tkinter` je standardní rozhraní Pythonu ke grafickému nástroji Tk a obvykle bývá součástí instalace Pythonu. Dostupnost se ale může lišit podle systému a způsobu instalace. Když `import tkinter` selže, podívej se do dokumentace pro svůj systém.
+
+<StepList items={[
+  "Nainstaluj Python z oficiální stránky.",
+  "Vytvoř nový soubor s názvem main.py.",
+  "Spusť soubor příkazem python main.py."
+]} />
+
+## 02 / Zdrojový kód
+
+Funkce `hod()` změní text ve výstupním prvku po stisknutí tlačítka. Všimni si, že do `command` předáváme funkci `hod` bez závorek. Tím říkáme Tkinteru, co má zavolat později.
+
+<CodeBlock
+  filename="main.py"
+  language="python"
+  code={`import random
+import tkinter as tk
+
+okno = tk.Tk()
+okno.title("Hrací kostka")
+okno.geometry("320x210")
+okno.configure(bg="#FFFFFF")
+
+vysledek = tk.Label(
+    okno,
+    text="4",
+    font=("Arial", 48, "bold"),
+    fg="#003399",
+    bg="#FFFFFF",
+)
+vysledek.pack(pady=18)
+
+def hod():
+    vysledek.config(text=str(random.randint(1, 6)))
+
+tk.Button(
+    okno,
+    text="Hodit kostkou",
+    command=hod,
+    bg="#00CCFF",
+    fg="#081426",
+    padx=16,
+    pady=6,
+).pack()
+
+okno.mainloop()`}
+/>
+
+<Tip title="Funkce jako příkaz tlačítka">
+  Zápis `command=hod` předává funkci jako hodnotu. Zápis `command=hod()` by ji spustil hned při vytváření tlačítka.
+</Tip>
+
+## 03 / Výsledek
+
+Po spuštění se otevře okno s číslem a tlačítkem. Každé stisknutí zavolá funkci `hod()` a zobrazí nové číslo od 1 do 6.
+
+## 04 / Vyzkoušej si to
+
+<StepList items={[
+  "Změň rozsah náhodných čísel a uprav popisek tlačítka tak, aby odpovídal.",
+  "Přidej druhou kostku a zobraz součet obou hodů.",
+  "Změň barvu nebo velikost zobrazeného výsledku."
+]} />
+
+<Callout kind="question" title="Otázka k zamyšlení">
+  Jak bys zjistil, kolikrát při stovce hodů padla šestka? Nejdřív si zkus navrhnout, co by si program musel pamatovat.
+</Callout>
+
+## Náhoda a bezpečnost
+
+Modul `random` je určený pro běžná náhodná čísla a simulace. Python výslovně upozorňuje, že jeho generátor není vhodný pro kryptografické účely. Hrací kostka je v pořádku; tajný token pro přihlášení tímto způsobem vytvářet nemáš.
+
+<Callout kind="explanation" title="Co si odnést">
+  Programování není jen psaní kódu. Je to způsob, jak nápad převést na funkční model, který můžeš postupně upravovat a zkoumat.
+</Callout>

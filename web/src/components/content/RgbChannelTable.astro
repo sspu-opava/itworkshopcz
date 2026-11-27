@@ -1,0 +1,36 @@
+---
+const colors = [
+  { label: "Červená", values: [255, 0, 0] },
+  { label: "Zelená", values: [0, 255, 0] },
+  { label: "Modrá", values: [0, 0, 255] },
+  { label: "Žlutá", values: [255, 255, 0] },
+  { label: "Azurová", values: [0, 255, 255] },
+  { label: "Purpurová", values: [255, 0, 255] },
+  { label: "Bílá", values: [255, 255, 255] },
+  { label: "Černá", values: [0, 0, 0] },
+];
+---
+
+<div class="rgb-table-wrap">
+  <table class="rgb-table">
+    <caption>Výsledky několika kombinací osmibitových RGB kanálů</caption>
+    <thead>
+      <tr><th scope="col">Výsledek</th><th scope="col">RGB</th><th scope="col">Hex</th></tr>
+    </thead>
+    <tbody>
+      {colors.map(({ label, values }) => {
+        const hex = `#${values.map((value) => value.toString(16).padStart(2, "0")).join("").toUpperCase()}`;
+        return (
+          <tr>
+            <th scope="row">
+              <span class="rgb-table__swatch" style={`background-color: ${hex}`} aria-hidden="true"></span>
+              {label}
+            </th>
+            <td><code>rgb({values.join(", ")})</code></td>
+            <td><code>{hex}</code></td>
+          </tr>
+        );
+      })}
+    </tbody>
+  </table>
+</div>

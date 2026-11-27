@@ -1,4 +1,5 @@
 import { defineConfig } from "astro/config";
+import mdx from "@astrojs/mdx";
 
 function designSystemDevCatalog() {
   return {
@@ -22,5 +23,5 @@ function designSystemDevCatalog() {
 export default defineConfig({
   output: "static",
   devToolbar: { enabled: false },
-  integrations: [designSystemDevCatalog()],
+  integrations: [mdx(), designSystemDevCatalog()],
 });

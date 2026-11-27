@@ -22,6 +22,30 @@ npm run build
 npm run preview
 ```
 
+Obsah je ve verzovaných kolekcích `web/src/content/{articles,tutorials,quizzes,games}/`. Pro články a návody použij `.mdx`; pro kvízy a hry JSON se schématy v `web/src/lib/content-schemas.ts`. Nový materiál ponech jako `status: "draft"`, dokud ho člověk nezkontroluje. `publishedAt` vyplň pouze pro doložené datum. Místní `astro dev` zobrazí návrhy včetně jejich seznamů; produkční build je vynechá z HTML i z rout. Značka `noindex` není řízení přístupu.
+
+Kontrola obsahových stránek a screenshoty vyžadují běžící `npm run dev` na portu 4321. V druhém PowerShellu:
+
+```powershell
+cd web
+npm run test:content
+```
+
+Příkaz zkontroluje návrhy, klávesnici, odkazy v obsahu, mobilní šířky a uloží snímky do `docs/screenshots/etapa-3/`. Pro porovnání statického preview nejprve sestav web a spusť preview na portu 4322:
+
+```powershell
+npm run build
+npm run preview -- --host 127.0.0.1 --port 4322
+```
+
+V dalším PowerShellu při běžícím dev serveru a preview:
+
+```powershell
+cd web
+$env:ITW_CONTENT_PROD_URL = "http://127.0.0.1:4322"
+npm run test:content
+```
+
 Kontrola mobilního a desktopového rozložení spolu se screenshoty vyžaduje spuštěný dev server v jednom PowerShellu. V druhém spusť:
 
 ```powershell

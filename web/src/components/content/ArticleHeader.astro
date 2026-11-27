@@ -11,7 +11,7 @@ interface Props {
 const { eyebrow, title, lead, image, imageAlt, headingLevel = 1 } = Astro.props;
 ---
 
-<header class="itw-article-header">
+<header class:list={["itw-article-header", { "itw-article-header--text-only": !image}]}>
   <div class="itw-article-header__copy">
     {eyebrow && <p class="itw-eyebrow">{eyebrow}</p>}
     {headingLevel === 1 ? <h1>{title}</h1> : headingLevel === 2 ? <h2>{title}</h2> : <h3>{title}</h3>}

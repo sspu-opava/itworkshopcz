@@ -1,0 +1,37 @@
+---
+import { getCollection, type CollectionEntry } from "astro:content";
+import ContentDetailLayout from "../../components/content/ContentDetailLayout.astro";
+import QuizPreview from "../../components/quiz/QuizPreview.astro";
+import { getAllContentItems, getCategoryLabel, getLevelLabel, isStandaloneQuiz, isVisibleContent } from "../../lib/content";
+
+interface Props {
+  entry: CollectionEntry<"quizzes">;
+}
+
+export async function getStaticPaths() {
+  const entries = await getCollection("quizzes");
+  const visible = (await getAllContentItems()).filter((item) => isVisibleContent(item) && isStandaloneQuiz(item));
+  const visibleSlugs = new Set(visible.map((item) => item.entry.data.slug));
+  return entries
+    .filter((entry) => entry.data.placement === "standalone" && visibleSlugs.has(entry.data.slug))
+    .map((entry) => ({ params: { slug: entry.data.slug }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+---
+
+<ContentDetailLayout
+  title={entry.data.title}
+  description={entry.data.description}
+  category={getCategoryLabel(entry.data.category)}
+  level={getLevelLabel(entry.data.level)}
+  durationMinutes={entry.data.durationMinutes}
+  status={entry.data.status}
+  typeLabel="Kvíz"
+  indexHref="/kvizy/"
+  indexLabel="Kvízy"
+  sections={[{ id: "otazky", title: "Otázky" }]}
+  sources={entry.data.sources}
+>
+  <QuizPreview id="otazky" quiz={entry.data} />
+</ContentDetailLayout>

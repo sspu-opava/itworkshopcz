@@ -1,0 +1,102 @@
+---
+import ArticleHeader from "./ArticleHeader.astro";
+import RelatedContent from "./RelatedContent.astro";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumb from "../layout/Breadcrumb.astro";
+import PageLayout from "../layout/PageLayout.astro";
+import TableOfContents from "../layout/TableOfContents.astro";
+
+interface Section {
+  id: string;
+  title: string;
+}
+
+interface Source {
+  title: string;
+  url: string;
+  checkedAt: string;
+  note?: string;
+}
+
+interface RelatedItem {
+  title: string;
+  href: string;
+  description: string;
+}
+
+interface Props {
+  title: string;
+  description: string;
+  category: string;
+  level: string;
+  durationMinutes: number;
+  status: "draft" | "published";
+  typeLabel: string;
+  indexHref: string;
+  indexLabel: string;
+  sections: Section[];
+  sources: Source[];
+  relatedItems?: RelatedItem[];
+}
+
+const {
+  title,
+  description,
+  category,
+  level,
+  durationMinutes,
+  status,
+  typeLabel,
+  indexHref,
+  indexLabel,
+  sections,
+  sources,
+  relatedItems = [],
+} = Astro.props;
+
+const draft = status === "draft";
+const checkedDate = (value: string) => new Intl.DateTimeFormat("cs-CZ", { day: "numeric", month: "numeric", year: "numeric", timeZone: "UTC" }).format(new Date(`${value}T00:00:00Z`));
+---
+
+<BaseLayout title={`${title} | ITWORKSHOP`} description={description} navMode="subpage">
+  {draft && <meta slot="head" name="robots" content="noindex, nofollow" />}
+  <div class="content-detail">
+    <div class="site-width">
+      <Breadcrumb items={[{ label: "Úvod", href: "/" }, { label: indexLabel, href: indexHref }, { label: title }]} />
+      <ArticleHeader eyebrow={`${category} / ${typeLabel}`} title={title} lead={description} />
+      <dl class="content-metadata">
+        <div><dt>Obtížnost</dt><dd>{level}</dd></div>
+        <div><dt>Délka</dt><dd>odhad {durationMinutes} min</dd></div>
+        <div><dt>Formát</dt><dd>{typeLabel}</dd></div>
+        <div><dt>Publikace</dt><dd>{draft ? "redakční návrh" : "publikováno"}</dd></div>
+      </dl>
+      {draft && <p class="content-review-note" role="note">Redakční náhled. Tento materiál čeká na lidskou kontrolu před případným zveřejněním.</p>}
+    </div>
+
+    <PageLayout width="wide">
+      <div class="content-reading-layout">
+        <TableOfContents title="Obsah materiálu" items={sections} />
+        <article class="content-prose"><slot /></article>
+      </div>
+    </PageLayout>
+
+    <div class="site-width">
+    {sources.length > 0 && (
+      <section class="content-sources" aria-labelledby="content-sources-title">
+        <h2 id="content-sources-title">Zdroje</h2>
+        <ul>
+          {sources.map((source) => (
+            <li>
+              <a href={source.url}>{source.title}</a>
+              <span>Ověřeno {checkedDate(source.checkedAt)}</span>
+              {source.note && <p>{source.note}</p>}
+            </li>
+          ))}
+        </ul>
+      </section>
+    )}
+
+    {relatedItems.length > 0 && <RelatedContent title="Související materiály" items={relatedItems} />}
+    </div>
+  </div>
+</BaseLayout>

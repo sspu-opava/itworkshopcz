@@ -2,15 +2,16 @@
 interface Props {
   title: string;
   description?: string;
+  id?: string;
 }
 
-const { title, description } = Astro.props;
+const { title, description, id } = Astro.props;
 ---
 
-<section class="itw-activity-shell itw-activity-shell--quiz" aria-label={`Kvíz: ${title}`}>
+<section id={id} class="itw-activity-shell itw-activity-shell--quiz" aria-label={`Kvíz: ${title}`}>
   <p class="itw-eyebrow">Kvíz</p>
   <h2>{title}</h2>
   {description && <p>{description}</p>}
   <div class="itw-activity-shell__content"><slot /></div>
-  <p class="itw-activity-shell__note">Vyhodnocování a reset budou doplněny v etapě 4.</p>
+  <p class="itw-activity-shell__note">Statický redakční náhled: odpovědi se nevyhodnocují ani neodesílají.</p>
 </section>

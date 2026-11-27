@@ -1,0 +1,68 @@
+---
+import Icon from "../brand/Icon.astro";
+import Disclosure from "../ui/Disclosure.astro";
+import RamModuleDiagram from "../content/RamModuleDiagram.astro";
+import QuizShell from "./QuizShell.astro";
+import type { QuizData } from "../../lib/content-schemas";
+
+interface Props {
+  quiz: QuizData;
+  id: string;
+}
+
+const { quiz, id } = Astro.props;
+---
+
+<QuizShell id={id} title={quiz.title} description={quiz.description}>
+  <ol class="quiz-preview__questions">
+    {quiz.questions.map((question, index) => (
+      <li id={`${id}-${question.id}`} class="quiz-preview__question">
+        <div class="quiz-preview__heading">
+          <Icon name="question" decorative size={25} />
+          <div>
+            <p class="quiz-preview__number">Úloha {String(index + 1).padStart(2, "0")} · {question.points} bod</p>
+            <h3>{question.prompt}</h3>
+          </div>
+        </div>
+        {question.type === "image" && question.image.component === "ram-module" && (
+          <RamModuleDiagram alt={question.image.alt} caption={question.image.caption} />
+        )}
+        {question.type === "single" || question.type === "image" ? (
+          <ul class="quiz-preview__options">
+            {question.options.map((option) => <li>{option.label}</li>)}
+          </ul>
+        ) : question.type === "boolean" ? (
+          <ul class="quiz-preview__options"><li>Pravda</li><li>Nepravda</li></ul>
+        ) : (
+          <div class="quiz-preview__matching">
+            <div>
+              <h4>Součástky</h4>
+              <ul>{question.items.map((item) => <li>{item.label}</li>)}</ul>
+            </div>
+            <div>
+              <h4>Možné funkce</h4>
+              <ul>{question.options.map((option) => <li>{option.label}</li>)}</ul>
+            </div>
+          </div>
+        )}
+        <Disclosure title="Odpověď a vysvětlení">
+          {question.type === "single" || question.type === "image" ? (
+            <p><strong>Správná odpověď:</strong> {question.options.find((option) => option.id === question.correctId)?.label}</p>
+          ) : question.type === "boolean" ? (
+            <p><strong>Správná odpověď:</strong> {question.correct ? "Pravda" : "Nepravda"}</p>
+          ) : (
+            <ul>
+              {question.correctPairs.map((pair) => (
+                <li>
+                  {question.items.find((item) => item.id === pair.itemId)?.label} — {question.options.find((option) => option.id === pair.optionId)?.label}
+                </li>
+              ))}
+            </ul>
+          )}
+          <p>{question.explanation}</p>
+        </Disclosure>
+      </li>
+    ))}
+  </ol>
+  <p class="quiz-preview__summary">Odpovědi si můžeš po přečtení zadání zkontrolovat v rozbalitelném vysvětlení. Náhled žádnou odpověď neodesílá.</p>
+</QuizShell>
