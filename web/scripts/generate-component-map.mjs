@@ -5,7 +5,10 @@ const projectDirectory = process.cwd();
 const workspaceDirectory = path.resolve(projectDirectory, "..");
 const sourcePath = path.join(workspaceDirectory, "reference/catalog-v1/src/components.json");
 const outputPath = path.join(projectDirectory, "src/data/component-map.json");
+const assetRegistryPath = path.join(workspaceDirectory, "reference/itworkshop-agenti/design-system/spec/asset-registry.json");
+const iconMapPath = path.join(projectDirectory, "src/data/icon-map.json");
 const source = JSON.parse(await readFile(sourcePath, "utf8"));
+const assetRegistry = JSON.parse(await readFile(assetRegistryPath, "utf8"));
 
 const implementations = {
   Logo: ["implemented", "components/brand/Logo.astro", "Používá původní SVG logotyp bez změny geometrie."],
@@ -27,7 +30,7 @@ const implementations = {
   QuoteBlock: ["implemented", "components/content/Quote.astro", "Citace používá blockquote/cite; zdroj se uvádí pouze při doložené atribuci."],
   ComparisonBlock: ["implemented", "components/content/Comparison.astro", "Srovnatelné položky se na úzké obrazovce skládají pod sebe."],
   StepList: ["implemented", "components/content/StepList.astro", "Pořadí kroků vyjadřuje sémantické ol/li."],
-  CodeBlock: ["implemented", "components/content/CodeBlock.astro", "Kopírování bere přesný text code bez číslování a má výběrový fallback."],
+  CodeBlock: ["implemented", "components/content/CodeBlock.astro", "Python se zvýrazňuje bezpečně přes tokeny; kopírování bere přesný text bez číslování a má výběrový fallback."],
   TerminalBlock: ["implemented", "components/content/Terminal.astro", "Jde o bezpečně vykreslenou textovou ukázku, nikdy o spuštěný shell."],
   AppPreview: ["deferred", "components/content/AppPreview.astro", "Komponenta má poctivý prázdný stav; katalog čeká na ověřený screenshot skutečné aplikace."],
   LinkBlock: ["implemented", "components/content/Link.astro", "Externí cíl se načte až po kliknutí; bez URL se zobrazí prostý text."],
@@ -59,4 +62,6 @@ const result = source.map((item) => {
 
 await mkdir(path.dirname(outputPath), { recursive: true });
 await writeFile(outputPath, `${JSON.stringify(result, null, 2)}\n`, "utf8");
-console.log(`Generated ${result.length} component entries at src/data/component-map.json.`);
+const icons = assetRegistry.assets.filter((asset) => asset.group !== "brand" && !asset.title.toUpperCase().includes("ITWORKSHOP"));
+await writeFile(iconMapPath, `${JSON.stringify(icons, null, 2)}\n`, "utf8");
+console.log(`Generated ${result.length} component entries and ${icons.length} icon entries.`);

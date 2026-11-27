@@ -197,7 +197,7 @@
     "family": "Programování a zdroje",
     "status": "implemented",
     "implementation": "components/content/CodeBlock.astro",
-    "note": "Kopírování bere přesný text code bez číslování a má výběrový fallback."
+    "note": "Python se zvýrazňuje bezpečně přes tokeny; kopírování bere přesný text bez číslování a má výběrový fallback."
   },
   {
     "id": "TerminalBlock",

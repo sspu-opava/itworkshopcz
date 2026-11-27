@@ -12,6 +12,8 @@ npm ci
 npm run dev
 ```
 
+Při běžícím vývojovém serveru je živý katalog dostupný na `http://localhost:4321/design-system/`. Katalog se vkládá pouze do `astro dev`; produkční `dist/` obsahuje pouze publikované stránky. Prohlížeč ikon servíruje SVG z původního registru jen během vývoje a ověřuje jejich SHA-256.
+
 Kontrola a produkční statický build:
 
 ```powershell
@@ -27,9 +29,13 @@ cd web
 npm run test:visual
 ```
 
-Skript používá nainstalovaný Microsoft Edge, ověřuje šířky 320, 390, 768 a 1440 CSS px a ukládá snímky do `docs/screenshots/etapa-1/`. TypeScript se kontroluje přes `astro check`; build je statický a nevytváří serverový runtime. Tokeny se generují z kanonického JSON v `reference/itworkshop-agenti/design-system/spec/tokens.json`, potřebná SVG se před buildem synchronizují a ověřují podle registru.
+Pro vývojářský katalog spusť ve druhém terminálu `npm run test:catalog`. Test ověřuje filtry, přepnutí tématu, dvě instance kopírování kódu, původní SVG download a responzivní rozložení. Snímky ukládá do `docs/screenshots/etapa-2/`. Skripty používají nainstalovaný Microsoft Edge a šířky 320, 390, 768 a 1440 CSS px. Mapu 38 vzorů a metadata ikon lze obnovit příkazem `npm run components:generate`; `npm run check` ověřuje jejich soulad s referenčními kontrakty a registry.
 
-Balíčky v etapě 1: Astro (SSG), `@astrojs/check` a TypeScript (kontrola zdrojů), Playwright (lokální kontrola viewportů a snímky). TypeScript je v řadě 6, kterou aktuální `@astrojs/check` podporuje. Nejsou přidány runtime knihovny, vzdálené fonty, CDN skripty ani cloudové služby.
+TypeScript se kontroluje přes `astro check`; produkční build je statický a nevytváří serverový runtime. Tokeny se generují z kanonického JSON v `reference/itworkshop-agenti/design-system/spec/tokens.json`, potřebná SVG se před buildem synchronizují a ověřují podle registru.
+
+Balíčky: Astro (SSG), `@astrojs/check` a TypeScript (kontrola zdrojů), Playwright (lokální kontrola viewportů, katalogu a snímky). TypeScript je v řadě 6, kterou aktuální `@astrojs/check` podporuje. Nejsou přidány runtime knihovny, vzdálené fonty, CDN skripty ani cloudové služby.
+
+Přehled veřejně použitelných props, stavů a omezení komponent je v [`docs/COMPONENTS.md`](docs/COMPONENTS.md); strojově čitelná mapa zůstává v `web/src/data/component-map.json`.
 
 Pracuj po etapách podle `docs/IMPLEMENTATION.md`. Před další etapou zkontroluj dokumentaci, diff, příkazy a screenshoty. Nevkládej přístupové údaje do Gitu.
 

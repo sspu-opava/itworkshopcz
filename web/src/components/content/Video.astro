@@ -1,3 +1,4 @@
+---
 interface Props {
   src?: string;
   poster?: string;
@@ -13,7 +14,7 @@ const { src, poster, type, description = "Video", captions } = Astro.props;
   {src ? (
     <video controls preload="none" poster={poster}>
       <source src={src} type={type} />
-      {captions && <track kind="captions" src={captions} srcLang="cs" label="Čeština" default />}
+      {captions && <track kind="captions" src={captions} srclang="cs" label="Čeština" default />}
       Váš prohlížeč nepodporuje přehrávání videa. <a href={src}>Stáhnout video</a>.
     </video>
   ) : (

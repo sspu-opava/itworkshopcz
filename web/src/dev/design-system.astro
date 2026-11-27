@@ -1,0 +1,206 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import CatalogExample from "./CatalogExample.astro";
+import componentMap from "../data/component-map.json";
+import iconMap from "../data/icon-map.json";
+import "../styles/catalog.css";
+
+const iconAssets = iconMap.map((asset) => ({
+  ...asset,
+  url: `/__design-system/${asset.path}`,
+}));
+const iconGroups = [...new Set(iconAssets.map((asset) => asset.group))].sort();
+const families = [...new Set(componentMap.map((item) => item.family))];
+const assetData = JSON.stringify(iconAssets).replaceAll("<", "\\u003c");
+---
+
+<BaseLayout
+  title="Design system · ITWORKSHOP"
+  description="Vývojářský katalog komponent a registrovaných SVG ikon ITWORKSHOP."
+  navMode="subpage"
+>
+  <meta slot="head" name="robots" content="noindex,nofollow" />
+  <div class="itw-catalog-site-width">
+    <header class="itw-catalog-hero">
+      <div>
+        <p class="itw-eyebrow">Vývojářský katalog · pouze lokální vývoj</p>
+        <h1>Design system</h1>
+        <p>Živé ukázky Astro komponent, stav jejich migrace a původní SVG ikony. Katalog je přístupný jen při spuštění <code>npm run dev</code>.</p>
+      </div>
+      <button class="itw-button itw-button--secondary" type="button" id="itw-theme-toggle" aria-pressed="false">Tmavý režim</button>
+    </header>
+
+    <section class="itw-catalog-section" aria-labelledby="itw-components-title">
+      <div class="itw-catalog-section__heading">
+        <div><p class="itw-eyebrow">38 vzorů</p><h2 id="itw-components-title">Komponenty</h2></div>
+        <p>Filtruj podle názvu, rodiny nebo stavu. Poznámka u každého vzoru říká, co už funguje a co zůstává pro další etapu.</p>
+      </div>
+      <div class="itw-catalog-controls">
+        <div class="itw-field"><label for="itw-component-search">Hledat komponentu</label><input id="itw-component-search" type="search" autocomplete="off" placeholder="Např. kód, kvíz, odkaz" /></div>
+        <div class="itw-field"><label for="itw-family-filter">Rodina</label><select id="itw-family-filter"><option value="all">Všechny rodiny</option>{families.map((family) => <option value={family}>{family}</option>)}</select></div>
+        <div class="itw-field"><label for="itw-status-filter">Stav</label><select id="itw-status-filter"><option value="all">Všechny stavy</option><option value="implemented">Implementováno</option><option value="demonstration">Demonstrace</option><option value="deferred">Odloženo</option></select></div>
+      </div>
+      <p class="itw-catalog-count" id="itw-component-count" role="status" aria-live="polite">Zobrazeno {componentMap.length} z {componentMap.length} vzorů</p>
+      <p class="itw-catalog-empty" id="itw-component-empty" hidden>Tomuto filtru neodpovídá žádná komponenta.</p>
+      <div class="itw-component-grid" id="itw-component-grid">
+        {componentMap.map((item) => (
+          <article
+            class="itw-component-card"
+            id={`component-${item.id}`}
+            data-component-card
+            data-family={item.family}
+            data-status={item.status}
+            data-search={`${item.id} ${item.label} ${item.description} ${item.contract} ${item.family}`}
+          >
+            <header class="itw-component-card__header">
+              <div><p class="itw-component-card__family">{item.family}</p><h3>{item.label}</h3><code>{item.id}</code></div>
+              <span class={`itw-status itw-status--${item.status}`}>{item.status === "implemented" ? "Implementováno" : item.status === "demonstration" ? "Demonstrace" : "Odloženo"}</span>
+            </header>
+            <p>{item.description}</p>
+            <div class="itw-component-card__preview"><CatalogExample id={item.id} /></div>
+            <details class="itw-component-card__details">
+              <summary>Kontrakt a stav migrace</summary>
+              <dl><dt>Vstup a pravidla</dt><dd>{item.contract}</dd><dt>Implementace</dt><dd><code>src/{item.implementation}</code></dd><dt>Poznámka</dt><dd>{item.note}</dd></dl>
+            </details>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    <section class="itw-catalog-section" id="itw-icons" aria-labelledby="itw-icons-title">
+      <div class="itw-catalog-section__heading">
+        <div><p class="itw-eyebrow">Originální registry</p><h2 id="itw-icons-title">Prohlížeč ikon</h2></div>
+        <p>Ikony se načítají jen při vývoji z původního registru. Výběry A/B zůstávají pracovní a stažené SVG si zachovávají originální bytes.</p>
+      </div>
+      <div class="itw-catalog-controls itw-catalog-controls--icons">
+        <div class="itw-field"><label for="itw-icon-search">Hledat ikonu</label><input id="itw-icon-search" type="search" autocomplete="off" placeholder="Název nebo ID" /></div>
+        <div class="itw-field"><label for="itw-icon-group">Skupina</label><select id="itw-icon-group"><option value="all">Všechny skupiny</option>{iconGroups.map((group) => <option value={group}>{group}</option>)}</select></div>
+        <div class="itw-field"><label for="itw-icon-variant">Varianta</label><select id="itw-icon-variant"><option value="all">Všechny varianty</option><option value="A">A · pracovní</option><option value="B">B · pracovní</option><option value="base">Bez varianty</option></select></div>
+        <div class="itw-field"><label for="itw-icon-size">Velikost náhledu</label><select id="itw-icon-size"><option value="24">24 px</option><option value="32" selected>32 px</option><option value="48">48 px</option><option value="64">64 px</option></select></div>
+      </div>
+      <p class="itw-catalog-count" id="itw-icon-count" role="status" aria-live="polite">Zobrazují se první ikony z {iconAssets.length} registrovaných prvků</p>
+      <div class="itw-icon-grid" id="itw-icon-grid"></div>
+      <button class="itw-button itw-button--secondary" type="button" id="itw-icon-more">Zobrazit další ikony</button>
+      <p class="itw-catalog-empty" id="itw-icon-empty" hidden>Tomuto filtru neodpovídá žádná ikona.</p>
+      <script type="application/json" id="itw-icon-data" set:html={assetData}></script>
+    </section>
+
+    <footer class="itw-catalog-footer"><p>Registr obsahuje {iconAssets.length} ikon mimo logotypy a katalogové přehledové listy. Zdrojová složka <code>reference/</code> se nemění.</p></footer>
+  </div>
+</BaseLayout>
+
+<script>
+  interface IconAsset {
+    id: string;
+    path: string;
+    group: string;
+    variant: string | null;
+    status: string;
+    title: string;
+    url: string;
+  }
+
+  const root = document.documentElement;
+  const normalize = (value: string) => value.toLocaleLowerCase("cs").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+  const cards = Array.from(document.querySelectorAll<HTMLElement>("[data-component-card]"));
+  const componentSearch = document.querySelector<HTMLInputElement>("#itw-component-search");
+  const familyFilter = document.querySelector<HTMLSelectElement>("#itw-family-filter");
+  const statusFilter = document.querySelector<HTMLSelectElement>("#itw-status-filter");
+  const componentCount = document.querySelector<HTMLElement>("#itw-component-count");
+  const componentEmpty = document.querySelector<HTMLElement>("#itw-component-empty");
+
+  function filterComponents() {
+    const term = normalize(componentSearch?.value.trim() ?? "");
+    let visible = 0;
+    for (const card of cards) {
+      const matches = normalize(card.dataset.search ?? "").includes(term)
+        && (familyFilter?.value === "all" || card.dataset.family === familyFilter?.value)
+        && (statusFilter?.value === "all" || card.dataset.status === statusFilter?.value);
+      card.hidden = !matches;
+      if (matches) visible++;
+    }
+    if (componentCount) componentCount.textContent = `Zobrazeno ${visible} z ${cards.length} vzorů`;
+    if (componentEmpty) componentEmpty.hidden = visible !== 0;
+  }
+
+  componentSearch?.addEventListener("input", filterComponents);
+  familyFilter?.addEventListener("change", filterComponents);
+  statusFilter?.addEventListener("change", filterComponents);
+
+  document.querySelector<HTMLButtonElement>("#itw-theme-toggle")?.addEventListener("click", (event) => {
+    const button = event.currentTarget as HTMLButtonElement;
+    const isDark = root.dataset.itwTheme !== "dark";
+    root.dataset.itwTheme = isDark ? "dark" : "light";
+    root.style.colorScheme = isDark ? "dark" : "light";
+    button.textContent = isDark ? "Světlý režim" : "Tmavý režim";
+    button.setAttribute("aria-pressed", String(isDark));
+  });
+
+  document.querySelector<HTMLElement>("[data-component-card] [data-catalog-action]")?.addEventListener("click", (event) => {
+    const card = (event.currentTarget as HTMLElement).closest("[data-component-card]");
+    const feedback = card?.querySelector<HTMLElement>("[data-catalog-feedback]");
+    if (feedback) feedback.textContent = "Ukázková akce byla spuštěna.";
+  });
+
+  const iconData = document.querySelector<HTMLScriptElement>("#itw-icon-data");
+  const iconAssets = JSON.parse(iconData?.textContent ?? "[]") as IconAsset[];
+  const iconSearch = document.querySelector<HTMLInputElement>("#itw-icon-search");
+  const iconGroup = document.querySelector<HTMLSelectElement>("#itw-icon-group");
+  const iconVariant = document.querySelector<HTMLSelectElement>("#itw-icon-variant");
+  const iconSize = document.querySelector<HTMLSelectElement>("#itw-icon-size");
+  const iconGrid = document.querySelector<HTMLElement>("#itw-icon-grid");
+  const iconCount = document.querySelector<HTMLElement>("#itw-icon-count");
+  const iconEmpty = document.querySelector<HTMLElement>("#itw-icon-empty");
+  const moreButton = document.querySelector<HTMLButtonElement>("#itw-icon-more");
+  let limit = 24;
+
+  function renderIcons() {
+    if (!iconGrid) return;
+    const term = normalize(iconSearch?.value.trim() ?? "");
+    const group = iconGroup?.value ?? "all";
+    const variant = iconVariant?.value ?? "all";
+    const size = Number(iconSize?.value ?? "32");
+    const filtered = iconAssets.filter((asset) => (group === "all" || asset.group === group)
+      && (variant === "all" || (variant === "base" ? !asset.variant : asset.variant === variant))
+      && normalize(`${asset.title} ${asset.id}`).includes(term));
+    const shown = filtered.slice(0, limit);
+    const nodes = shown.map((asset) => {
+      const card = document.createElement("article");
+      card.className = "itw-icon-card";
+      const visual = document.createElement("div");
+      visual.className = "itw-icon-card__visual";
+      const image = document.createElement("img");
+      image.src = asset.url;
+      image.alt = "";
+      image.width = size;
+      image.height = size;
+      image.loading = "lazy";
+      visual.append(image);
+      const title = document.createElement("strong");
+      title.textContent = asset.title;
+      const metadata = document.createElement("small");
+      metadata.textContent = `${asset.group}${asset.variant ? ` · varianta ${asset.variant} (pracovní)` : ""}`;
+      const status = document.createElement("small");
+      status.textContent = asset.status;
+      const download = document.createElement("a");
+      download.href = `${asset.url}?download=1`;
+      download.download = asset.path.split("/").pop() ?? "ikona.svg";
+      download.textContent = "Stáhnout SVG";
+      download.setAttribute("aria-label", `Stáhnout SVG: ${asset.title}`);
+      card.append(visual, title, metadata, status, download);
+      return card;
+    });
+    iconGrid.replaceChildren(...nodes);
+    if (iconCount) iconCount.textContent = `Zobrazeno ${shown.length} z ${filtered.length} ikon`;
+    if (iconEmpty) iconEmpty.hidden = filtered.length !== 0;
+    if (moreButton) moreButton.hidden = shown.length >= filtered.length;
+  }
+
+  iconSearch?.addEventListener("input", () => { limit = 24; renderIcons(); });
+  iconGroup?.addEventListener("change", () => { limit = 24; renderIcons(); });
+  iconVariant?.addEventListener("change", () => { limit = 24; renderIcons(); });
+  iconSize?.addEventListener("change", renderIcons);
+  moreButton?.addEventListener("click", () => { limit += 48; renderIcons(); });
+  filterComponents();
+  renderIcons();
+</script>

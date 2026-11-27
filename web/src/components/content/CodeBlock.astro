@@ -1,4 +1,6 @@
 ---
+import { highlightCode } from "../../utils/syntax-highlight";
+
 interface Props {
   code: string;
   language?: string;
@@ -6,6 +8,7 @@ interface Props {
 }
 
 const { code, language = "text", filename } = Astro.props;
+const highlightedCode = highlightCode(code, language);
 ---
 
 <section class="itw-code-block" data-itw-code-block>
@@ -16,7 +19,7 @@ const { code, language = "text", filename } = Astro.props;
       <button class="itw-code-block__copy" type="button" data-copy-code>Kopírovat kód</button>
     </header>
   )}
-  <pre tabindex="0"><code data-code-content>{code}</code></pre>
+  <pre tabindex="0"><code data-code-content>{highlightedCode.map((token) => token.kind === "plain" ? token.text : <span class={`itw-code-token itw-code-token--${token.kind}`}>{token.text}</span>)}</code></pre>
   <p class="itw-code-block__status" role="status" aria-live="polite" data-copy-status></p>
 </section>
 

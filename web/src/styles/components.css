@@ -22,8 +22,9 @@
 .itw-section-heading { display: flex; align-items: center; gap: var(--space-3); margin-block: var(--space-6) var(--space-4); }
 .itw-section-heading h2, .itw-section-heading h3 { margin: 0; }
 .itw-section-heading__number { margin-right: var(--space-3); color: var(--itw-text-muted); font-family: var(--font-code); }
-.itw-bullet-list { display: grid; gap: var(--space-2); padding-left: 1.5rem; }
-.itw-bullet-list li::marker { color: var(--itw-action); }
+.itw-bullet-list { display: grid; gap: var(--space-2); padding-left: 0; list-style: none; }
+.itw-bullet-list li { position: relative; padding-left: 28px; }
+.itw-bullet-list li::before { position: absolute; top: .4em; left: 0; width: 16px; height: 14px; background: url("/assets/odrazka-oko.svg") center / contain no-repeat; content: ""; }
 .itw-section-divider { display: flex; justify-content: center; padding-block: var(--space-5); }
 .itw-section-divider img { width: min(160px, 40vw); height: auto; }
 .itw-figure { margin: var(--space-6) 0; }
@@ -53,6 +54,10 @@
 .itw-code-block__language { margin-left: auto; color: var(--ice); font-family: var(--font-code); }
 .itw-code-block pre, .itw-terminal pre { max-width: 100%; overflow-x: auto; padding: var(--space-4); margin: 0; font-family: var(--font-code); line-height: 1.55; tab-size: 4; }
 .itw-code-block code, .itw-terminal code { font-family: inherit; white-space: pre; }
+.itw-code-token--comment { color: var(--ice); }
+.itw-code-token--string, .itw-code-token--keyword { color: var(--cyan); }
+.itw-code-token--builtin { color: var(--white); font-weight: 700; }
+.itw-code-token--number { color: var(--ice); font-weight: 700; }
 .itw-code-block__copy { min-height: 38px; padding: 0 var(--space-3); border: 1px solid var(--ice); border-radius: var(--radius-sm); color: var(--white); background: transparent; font: inherit; cursor: pointer; }
 .itw-code-block__copy:hover { background: #172b42; }
 .itw-code-block__status { min-height: 1.6em; padding: 0 var(--space-4) var(--space-2); margin: 0; color: var(--ice); font-size: .85rem; }

@@ -18,6 +18,7 @@ const approvedAssets = [
   { source: "assets/education/ikony/zamysleni.svg", output: "zamysleni.svg" },
   { source: "assets/education/ikony/pozor.svg", output: "pozor.svg" },
   { source: "assets/education/ikony/experiment.svg", output: "experiment.svg" },
+  { source: "assets/education/odrazky/odrazka-oko.svg", output: "odrazka-oko.svg" },
   { source: "assets/education/predely/predel-vlna.svg", output: "predel-vlna.svg" },
 ];
 const checkOnly = process.argv.includes("--check");
