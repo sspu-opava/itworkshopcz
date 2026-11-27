@@ -1,0 +1,21 @@
+---
+import Icon from "../brand/Icon.astro";
+
+interface Props {
+  level?: 2 | 3;
+  title: string;
+  number?: string;
+  icon?: "question" | "tip" | "explanation" | "reflection" | "warning" | "experiment";
+}
+
+const { level = 2, title, number, icon } = Astro.props;
+---
+
+<div class="itw-section-heading">
+  {icon && <Icon name={icon} decorative size={30} />}
+  {level === 2 ? (
+    <h2>{number && <span class="itw-section-heading__number">{number}</span>}{title}</h2>
+  ) : (
+    <h3>{number && <span class="itw-section-heading__number">{number}</span>}{title}</h3>
+  )}
+</div>

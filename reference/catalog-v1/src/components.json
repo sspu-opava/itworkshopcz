@@ -1,0 +1,268 @@
+[
+  {
+    "id": "Logo",
+    "label": "Logotyp",
+    "description": "Originální SVG; v tmavém režimu se mění pouze modrá na bílou.",
+    "contract": "Vstup: originální SVG. Zachovat poměr stran; barevná inverze bez změny křivek. Ochranná zóna a minimální velikost čekají na schválení.",
+    "family": "Identita a tokeny"
+  },
+  {
+    "id": "ColorTokens",
+    "label": "Barevná paleta",
+    "description": "Pojmenované hodnoty převzaté z tokens.css.",
+    "contract": "Primitivní tokeny. Pro ovládání používat sémantické tokeny; cyan na bílé nepoužívat jako drobný text.",
+    "family": "Identita a tokeny"
+  },
+  {
+    "id": "Typography",
+    "label": "Typografická stupnice",
+    "description": "Arial / Helvetica, 16 px a řádkování 1,65.",
+    "contract": "H1 33–52 px, H2 25 px, H3 18 px; nadpisy v reálné stránce hierarchicky, ukázky zde nejsou nadpisy dokumentu.",
+    "family": "Identita a tokeny"
+  },
+  {
+    "id": "Spacing",
+    "label": "Rozestupy a zaoblení",
+    "description": "Modulární stupnice 4 px, běžné zaoblení 6–8 px.",
+    "contract": "Tokeny --space-1 až --space-8 dle zdrojové definice, nikoli libovolné mezihodnoty.",
+    "family": "Identita a tokeny"
+  },
+  {
+    "id": "ArticleHeader",
+    "label": "Titulní blok",
+    "description": "Text a obraz jsou samostatné vrstvy.",
+    "contract": "Vstup: téma, titulek, perex, volitelná fotografie s alt. Fotografie z referenčního návodu je generovaná ilustrace.",
+    "family": "Publikační komponenty"
+  },
+  {
+    "id": "Breadcrumb",
+    "label": "Drobečková navigace",
+    "description": "Skutečné navigační odkazy v rámci katalogu.",
+    "contract": "Odkazy pouze na existující cíle; aktuální položka označena aria-current.",
+    "family": "Publikační komponenty"
+  },
+  {
+    "id": "SectionHeading",
+    "label": "Nadpis kapitoly",
+    "description": "Charakteristické oko a číslování.",
+    "contract": "V reálném článku použít odpovídající h2/h3. Dekorativní ikonu skrýt před asistivní technologií.",
+    "family": "Publikační komponenty"
+  },
+  {
+    "id": "BulletList",
+    "label": "Značkové odrážky",
+    "description": "Vlastní symbol místo běžné tečky.",
+    "contract": "Sémantické ul/li, role=list zachovává význam i při odstranění standardních odrážek.",
+    "family": "Publikační komponenty"
+  },
+  {
+    "id": "SectionDivider",
+    "label": "Grafický předěl",
+    "description": "Původní vektorová vlnovka.",
+    "contract": "Dekorativní předěl; nepoužívat jako jedinou signalizaci hierarchie.",
+    "family": "Publikační komponenty"
+  },
+  {
+    "id": "FigureBlock",
+    "label": "Ilustrace s popiskem",
+    "description": "Samostatná fotografie a vysvětlení.",
+    "contract": "figure/figcaption; popis obsahu v alt, kontext v popisku.",
+    "family": "Publikační komponenty"
+  },
+  {
+    "id": "TipBlock",
+    "label": "Tip",
+    "description": "Významově odlišený obsahový blok.",
+    "contract": "Vstup: nadpis, obsah; ikona tip. Používat pouze pro daný význam, ne jako univerzální dekoraci.",
+    "family": "Výukové bloky"
+  },
+  {
+    "id": "QuestionBlock",
+    "label": "Otázka k zamyšlení",
+    "description": "Významově odlišený obsahový blok.",
+    "contract": "Vstup: nadpis, obsah; ikona question. Používat pouze pro daný význam, ne jako univerzální dekoraci.",
+    "family": "Výukové bloky"
+  },
+  {
+    "id": "ReflectionBlock",
+    "label": "Zamyšlení",
+    "description": "Významově odlišený obsahový blok.",
+    "contract": "Vstup: nadpis, obsah; ikona reflection. Používat pouze pro daný význam, ne jako univerzální dekoraci.",
+    "family": "Výukové bloky"
+  },
+  {
+    "id": "ExplanationBlock",
+    "label": "Vysvětlení",
+    "description": "Významově odlišený obsahový blok.",
+    "contract": "Vstup: nadpis, obsah; ikona explanation. Používat pouze pro daný význam, ne jako univerzální dekoraci.",
+    "family": "Výukové bloky"
+  },
+  {
+    "id": "WarningBlock",
+    "label": "Pozor",
+    "description": "Významově odlišený obsahový blok.",
+    "contract": "Vstup: nadpis, obsah; ikona warning. Používat pouze pro daný význam, ne jako univerzální dekoraci.",
+    "family": "Výukové bloky"
+  },
+  {
+    "id": "ExperimentBlock",
+    "label": "Experiment",
+    "description": "Významově odlišený obsahový blok.",
+    "contract": "Vstup: nadpis, obsah; ikona experiment. Používat pouze pro daný význam, ne jako univerzální dekoraci.",
+    "family": "Výukové bloky"
+  },
+  {
+    "id": "QuoteBlock",
+    "label": "Citace",
+    "description": "Vlastní typografický symbol citace.",
+    "contract": "blockquote a cite; nezaměňovat citaci za ověřený výrok konkrétní osoby.",
+    "family": "Výukové bloky"
+  },
+  {
+    "id": "ComparisonBlock",
+    "label": "Porovnání",
+    "description": "Dvě rovnocenné karty.",
+    "contract": "Vstup: dvě nebo více srovnatelných položek. Na mobilu pod sebou.",
+    "family": "Výukové bloky"
+  },
+  {
+    "id": "StepList",
+    "label": "Postup",
+    "description": "Číslované kroky v logickém pořadí.",
+    "contract": "Sémantické ol/li, pořadí nese význam.",
+    "family": "Výukové bloky"
+  },
+  {
+    "id": "CodeBlock",
+    "label": "Zdrojový kód",
+    "description": "Skutečný Python, kopírování bez čísel řádků.",
+    "contract": "pre/code; CSS overflow uvnitř bloku; clipboard nebo výběr textu jako fallback. Záhlaví bez imitace IDE.",
+    "family": "Programování a zdroje"
+  },
+  {
+    "id": "TerminalBlock",
+    "label": "Terminál",
+    "description": "Příkaz a jeho očekávaný výstup.",
+    "contract": "Textová ukázka, nikoli skutečný shell. Žádné nebezpečné spouštění příkazů.",
+    "family": "Programování a zdroje"
+  },
+  {
+    "id": "AppPreview",
+    "label": "Ukázka aplikace",
+    "description": "Snímek skutečně spuštěné aplikace z referenčního návodu.",
+    "contract": "Používat reálný screenshot, nebo jasně označené schéma.",
+    "family": "Programování a zdroje"
+  },
+  {
+    "id": "LinkBlock",
+    "label": "Odkaz na zdroj",
+    "description": "Skutečný externí zdroj, bez načtení do stránky.",
+    "contract": "Vstup: URL, text, popis. Externí obsah se nenačítá před kliknutím.",
+    "family": "Programování a zdroje"
+  },
+  {
+    "id": "DownloadBlock",
+    "label": "Soubor ke stažení",
+    "description": "Přímé stažení demonstračního programu.",
+    "contract": "Funkční download, soubor je součástí HTML.",
+    "family": "Programování a zdroje"
+  },
+  {
+    "id": "AudioBlock",
+    "label": "Audio",
+    "description": "Skutečná lokální ukázka tónu 440 Hz.",
+    "contract": "Nativní audio, bez autoplay; stručná textová alternativa.",
+    "family": "Programování a zdroje"
+  },
+  {
+    "id": "VideoBlock",
+    "label": "Video – bez dostupného média",
+    "description": "Prázdný stav, nikoli falešný přehrávač.",
+    "contract": "Použít video až se skutečným médiem. Tento katalog demonstruje pouze prázdný stav.",
+    "family": "Programování a zdroje"
+  },
+  {
+    "id": "Button",
+    "label": "Tlačítka",
+    "description": "Primární, sekundární a deaktivovaný stav.",
+    "contract": "button type=button; disabled pouze pro skutečně neaktivní stav. Akce vrací viditelnou zprávu.",
+    "family": "Ovládací prvky"
+  },
+  {
+    "id": "InputField",
+    "label": "Textové pole",
+    "description": "Validace ukázkové hodnoty bez odesílání.",
+    "contract": "Label, required, minlength; lokální validace bez přenosu.",
+    "family": "Ovládací prvky"
+  },
+  {
+    "id": "SelectField",
+    "label": "Výběrové pole",
+    "description": "Volba režimu s okamžitým výsledkem.",
+    "contract": "Nativní select s popiskem, change aktualizuje výstup.",
+    "family": "Ovládací prvky"
+  },
+  {
+    "id": "Disclosure",
+    "label": "Rozbalovací blok",
+    "description": "Nápověda na vyžádání.",
+    "contract": "details/summary: funguje bez JavaScriptu, dostupné klávesnicí.",
+    "family": "Ovládací prvky"
+  },
+  {
+    "id": "SingleChoice",
+    "label": "Jedna správná odpověď",
+    "description": "Výběr odpovědi, vyhodnocení a reset.",
+    "contract": "Vstup: otázka, možnosti, správná množina, vysvětlení. Bod 1 pouze za přesnou shodu; nápověda neprozrazuje odpověď.",
+    "family": "Kvízy a zpětná vazba"
+  },
+  {
+    "id": "MultiChoice",
+    "label": "Více správných odpovědí",
+    "description": "Výběr odpovědi, vyhodnocení a reset.",
+    "contract": "Vstup: otázka, možnosti, správná množina, vysvětlení. Bod 1 pouze za přesnou shodu; nápověda neprozrazuje odpověď.",
+    "family": "Kvízy a zpětná vazba"
+  },
+  {
+    "id": "TrueFalse",
+    "label": "Pravda / nepravda",
+    "description": "Výběr odpovědi, vyhodnocení a reset.",
+    "contract": "Vstup: otázka, možnosti, správná množina, vysvětlení. Bod 1 pouze za přesnou shodu; nápověda neprozrazuje odpověď.",
+    "family": "Kvízy a zpětná vazba"
+  },
+  {
+    "id": "ShortAnswer",
+    "label": "Krátká odpověď",
+    "description": "Číselná odpověď s kontrolou.",
+    "contract": "Číselné porovnání, prázdný vstup blokuje nativní validace.",
+    "family": "Kvízy a zpětná vazba"
+  },
+  {
+    "id": "MatchingQuestion",
+    "label": "Přiřazování",
+    "description": "Dvě dvojice, hodnocení po potvrzení.",
+    "contract": "Výběrová pole místo povinného drag-and-drop; 0–2 správných dvojic.",
+    "family": "Kvízy a zpětná vazba"
+  },
+  {
+    "id": "ColorMixer",
+    "label": "RGB mixér",
+    "description": "Tři posuvníky, okamžitý přepočet barvy a HEX.",
+    "contract": "Vstupy 0–255; výstup hex a RGB, kontrast textu vypočten z relativní luminance.",
+    "family": "Interaktivní laboratoře"
+  },
+  {
+    "id": "CalculationBlock",
+    "label": "Počet kombinací",
+    "description": "Posuvník délky, exaktní celočíselný výpočet.",
+    "contract": "BigInt, model počtu kombinací, nikoli odhad bezpečnosti reálného hesla.",
+    "family": "Interaktivní laboratoře"
+  },
+  {
+    "id": "GameShell",
+    "label": "Bitová výzva",
+    "description": "Minihra s HUD, ovládáním, výsledkem a restartem.",
+    "contract": "Čtyři cíle, přesná shoda, další cíl po úspěchu, dokončení a reset. Bez časového tlaku; nejde o kompletní arkádu.",
+    "family": "Herní komponenty"
+  }
+]

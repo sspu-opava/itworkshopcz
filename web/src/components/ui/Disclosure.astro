@@ -1,0 +1,12 @@
+interface Props {
+  title: string;
+  open?: boolean;
+}
+
+const { title, open = false } = Astro.props;
+---
+
+<details class="itw-disclosure" open={open}>
+  <summary>{title}</summary>
+  <div class="itw-disclosure__body"><slot /></div>
+</details>

@@ -1,0 +1,20 @@
+interface Props {
+  src?: string;
+  type?: string;
+  description?: string;
+}
+
+const { src, type, description = "Zvukový záznam" } = Astro.props;
+---
+
+<figure class="itw-media">
+  {src ? (
+    <audio controls preload="none">
+      <source src={src} type={type} />
+      Váš prohlížeč nepodporuje přehrávání audia. <a href={src}>Stáhnout zvukový soubor</a>.
+    </audio>
+  ) : (
+    <p class="itw-empty-state">{description}: zvukový soubor zatím není přiložen.</p>
+  )}
+  {description && src && <figcaption>{description}</figcaption>}
+</figure>

@@ -1,0 +1,30 @@
+---
+export type IconName = "question" | "tip" | "explanation" | "reflection" | "warning" | "experiment";
+
+interface Props {
+  name: IconName;
+  alt?: string;
+  decorative?: boolean;
+  size?: number;
+}
+
+const iconPaths: Record<IconName, string> = {
+  question: "/assets/otazka.svg",
+  tip: "/assets/tip.svg",
+  explanation: "/assets/vysvetleni.svg",
+  reflection: "/assets/zamysleni.svg",
+  warning: "/assets/pozor.svg",
+  experiment: "/assets/experiment.svg",
+};
+
+const { name, alt = "", decorative = alt.length === 0, size = 32 } = Astro.props;
+---
+
+<img
+  class="itw-icon"
+  src={iconPaths[name]}
+  width={size}
+  alt={decorative ? "" : alt}
+  aria-hidden={decorative ? "true" : undefined}
+  loading="lazy"
+/>

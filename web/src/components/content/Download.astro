@@ -1,0 +1,13 @@
+interface Props {
+  href: string;
+  filename: string;
+  description?: string;
+}
+
+const { href, filename, description } = Astro.props;
+---
+
+<div class="itw-download-block">
+  <div><strong>{filename}</strong>{description && <p>{description}</p>}</div>
+  <a href={href} download>{filename} · stáhnout</a>
+</div>

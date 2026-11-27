@@ -1,0 +1,18 @@
+---
+interface Props {
+  href?: string;
+  label?: string;
+  size?: "header" | "footer" | "large";
+}
+
+const { href, label = "ITWORKSHOP", size = "header" } = Astro.props;
+const imageClass = `itw-logo itw-logo--${size}`;
+---
+
+{href ? (
+  <a class={imageClass} href={href} aria-label={label}>
+    <img src="/assets/logo-itworkshop.svg" width="1203" height="146" alt="" />
+  </a>
+) : (
+  <img class={imageClass} src="/assets/logo-itworkshop.svg" width="1203" height="146" alt={label} />
+)}

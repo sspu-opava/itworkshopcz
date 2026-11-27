@@ -1,0 +1,30 @@
+{
+  "name": "itworkshop-core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "assets:sync": "node scripts/sync-brand-assets.mjs",
+    "assets:check": "node scripts/sync-brand-assets.mjs --check",
+    "components:generate": "node scripts/generate-component-map.mjs",
+    "tokens:generate": "node scripts/generate-tokens.mjs",
+    "tokens:check": "node scripts/generate-tokens.mjs --check",
+    "components:check": "node scripts/check-component-map.mjs",
+    "prebuild": "npm run tokens:generate && npm run assets:sync",
+    "build": "astro check && astro build",
+    "check": "npm run tokens:check && npm run assets:check && npm run components:check && astro check",
+    "preview": "astro preview",
+    "test:visual": "node scripts/visual-smoke.mjs",
+    "test:catalog": "node scripts/catalog-smoke.mjs"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "astro": "7.4.13",
+    "playwright": "1.65.1",
+    "typescript": "6.0.3"
+  }
+}

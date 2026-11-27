@@ -1,0 +1,115 @@
+---
+import AppPreview from "../components/content/AppPreview.astro";
+import ArticleHeader from "../components/content/ArticleHeader.astro";
+import Audio from "../components/content/Audio.astro";
+import BulletList from "../components/content/BulletList.astro";
+import Callout from "../components/content/Callout.astro";
+import CodeBlock from "../components/content/CodeBlock.astro";
+import Comparison from "../components/content/Comparison.astro";
+import Download from "../components/content/Download.astro";
+import Explanation from "../components/content/Explanation.astro";
+import Experiment from "../components/content/Experiment.astro";
+import Figure from "../components/content/Figure.astro";
+import Link from "../components/content/Link.astro";
+import Question from "../components/content/Question.astro";
+import Quote from "../components/content/Quote.astro";
+import Reflection from "../components/content/Reflection.astro";
+import SectionDivider from "../components/content/SectionDivider.astro";
+import SectionHeading from "../components/content/SectionHeading.astro";
+import StepList from "../components/content/StepList.astro";
+import Terminal from "../components/content/Terminal.astro";
+import Tip from "../components/content/Tip.astro";
+import Video from "../components/content/Video.astro";
+import Breadcrumb from "../components/layout/Breadcrumb.astro";
+import Logo from "../components/brand/Logo.astro";
+import Button from "../components/ui/Button.astro";
+import Disclosure from "../components/ui/Disclosure.astro";
+import InputField from "../components/ui/InputField.astro";
+import SelectField from "../components/ui/SelectField.astro";
+import GameShell from "../components/game/GameShell.astro";
+import LabShell from "../components/lab/LabShell.astro";
+import QuizShell from "../components/quiz/QuizShell.astro";
+
+interface Props { id: string; }
+const { id } = Astro.props;
+const tokens = ["blue", "cyan", "night", "ice", "ink", "muted", "line", "good", "bad"];
+const list = ["Obsah a logika zůstávají oddělené.", "Každý ovládací prvek dostane popisek."];
+---
+
+{id === "Logo" ? (
+  <Logo size="large" label="Originální logotyp ITWORKSHOP" />
+) : id === "ColorTokens" ? (
+  <div class="itw-token-swatches" aria-label="Ukázka barevných tokenů">
+    {tokens.map((token) => <div><span style={`background-color:var(--${token})`}></span><code>--{token}</code></div>)}
+  </div>
+) : id === "Typography" ? (
+  <div class="itw-type-samples"><p class="itw-eyebrow">Eyebrow / nadpis před sekcí</p><p class="itw-type-samples__h1">Nadpis stránky</p><p class="itw-type-samples__h2">Nadpis sekce</p><p class="itw-type-samples__h3">Nadpis bloku</p><p>Běžný text používá lokální systémový font.</p></div>
+) : id === "Spacing" ? (
+  <div class="itw-spacing-samples">{[1, 2, 3, 4, 5, 6, 8].map((step) => <div><span style={`--itw-space-value:var(--space-${step})`}></span><code>--space-{step}</code></div>)}</div>
+) : id === "ArticleHeader" ? (
+  <ArticleHeader headingLevel={2} eyebrow="Ukázkový typ materiálu" title="Zkoumáme počítač" lead="Titulní blok odděluje nadpis a perex od případného skutečného obrázku." />
+) : id === "Breadcrumb" ? (
+  <Breadcrumb items={[{ label: "Domů", href: "/" }, { label: "Design system", href: "/design-system/" }, { label: "Ukázka" }]} />
+) : id === "SectionHeading" ? (
+  <SectionHeading title="Co se děje uvnitř?" number="01" icon="question" />
+) : id === "BulletList" ? (
+  <BulletList items={list} />
+) : id === "SectionDivider" ? (
+  <SectionDivider />
+) : id === "FigureBlock" ? (
+  <Figure src="/assets/otazka.svg" alt="Originální výuková ikona otazníku v3.2" width={144} height={128} caption="Originální registrovaná ikona použitá v příkladu." />
+) : id === "TipBlock" ? (
+  <Tip title="Tip">Rozděl si větší úlohu na menší kroky.</Tip>
+) : id === "QuestionBlock" ? (
+  <Question title="Otázka k zamyšlení">Kde už ses s tímto principem setkal?</Question>
+) : id === "ReflectionBlock" ? (
+  <Reflection title="Zamyšlení">Co bys chtěl příště prozkoumat podrobněji?</Reflection>
+) : id === "ExplanationBlock" ? (
+  <Explanation title="Vysvětlení">Tento blok vysvětluje pojem v jeho kontextu.</Explanation>
+) : id === "WarningBlock" ? (
+  <Callout kind="warning" title="Pozor">Ukázkový blok upozorní na důležitou podmínku.</Callout>
+) : id === "ExperimentBlock" ? (
+  <Experiment title="Experiment">Připrav pomůcky, proveď postup a zaznamenej pozorování.</Experiment>
+) : id === "QuoteBlock" ? (
+  <Quote text="Ukázkový text citace, jehož zdroj musí být uveden při skutečném použití." attribution="Ukázka kompozice" />
+) : id === "ComparisonBlock" ? (
+  <Comparison items={[{ title: "Položka 1", description: "První porovnávaná vlastnost." }, { title: "Položka 2", description: "Druhá porovnávaná vlastnost." }]} />
+) : id === "StepList" ? (
+  <StepList items={["Nejprve si přečti zadání.", "Potom připrav potřebné pomůcky.", "Nakonec popiš výsledek."]} />
+) : id === "CodeBlock" ? (
+  <div class="itw-catalog-code-examples"><CodeBlock language="Python" filename="priklad.py" code={`jmeno = "svět"
+print(f"Ahoj, {jmeno}!")`} /><CodeBlock language="Python" filename="dalsi.py" code={`vysledek = 2 + 2
+print(vysledek)`} /></div>
+) : id === "TerminalBlock" ? (
+  <Terminal command="python --version" />
+) : id === "AppPreview" ? (
+  <AppPreview />
+) : id === "LinkBlock" ? (
+  <Link href="/" title="Úvodní stránka" description="Skutečný interní cíl v tomto projektu." />
+) : id === "DownloadBlock" ? (
+  <Download href="/assets/otazka.svg" filename="otazka.svg" description="Originální lokální soubor SVG." />
+) : id === "AudioBlock" ? (
+  <Audio description="Ukázka zvukového bloku" />
+) : id === "VideoBlock" ? (
+  <Video description="Ukázka video bloku" />
+) : id === "Button" ? (
+  <div class="itw-button-samples"><Button><span data-catalog-action>Spustit ukázkovou akci</span></Button><Button variant="secondary" disabled>Deaktivovaná varianta</Button><p role="status" data-catalog-feedback></p></div>
+) : id === "InputField" ? (
+  <InputField id="catalog-demo-input" label="Název pokusu" required minLength={3} hint="Zadání zůstává pouze v tomto formuláři." />
+) : id === "SelectField" ? (
+  <SelectField id="catalog-demo-select" label="Režim zobrazení" options={[{ value: "text", label: "Text" }, { value: "diagram", label: "Diagram" }]} />
+) : id === "Disclosure" ? (
+  <Disclosure title="Zobrazit nápovědu">Nápověda se otevře až po aktivaci souhrnu.</Disclosure>
+) : ["SingleChoice", "MultiChoice", "TrueFalse", "ShortAnswer", "MatchingQuestion"].includes(id) ? (
+  <QuizShell title="Zkušební otázka" description="Statická ukázka struktury před etapou interaktivity.">
+    <fieldset disabled class="itw-demo-fieldset"><legend>Jaký formát používá tento web?</legend><label><input type="radio" name={`demo-${id}`} /> Otevřené výukové materiály</label><label><input type="radio" name={`demo-${id}`} /> Přihlašovací LMS</label></fieldset>
+  </QuizShell>
+) : id === "ColorMixer" ? (
+  <LabShell title="RGB mixér" description="Ukázka laboratorní plochy, zatím bez posuvníků."><div class="itw-demo-swatch" aria-label="Ukázka barvy azurová">--cyan · #00CCFF</div></LabShell>
+) : id === "CalculationBlock" ? (
+  <LabShell title="Počet kombinací" description="Ukázka bloku pro výpočet, bez interaktivního ovládání."><p>Pro osm bitů existuje 2<sup>8</sup> = 256 možných hodnot.</p></LabShell>
+) : id === "GameShell" ? (
+  <GameShell title="Bitová výzva" instructions="Cílem bude sestavit hodnotu z jednotlivých bitů. Bez časového limitu."><p>Ukázka herního prostoru. Ovládání se doplní v etapě 4.</p></GameShell>
+) : (
+  <p>Ukázka není dostupná.</p>
+)}

@@ -1,0 +1,21 @@
+interface Props {
+  href?: string;
+  title: string;
+  description?: string;
+  external?: boolean;
+}
+
+const { href, title, description, external = false } = Astro.props;
+---
+
+<div class="itw-link-block">
+  {href ? (
+    <a href={href} target={external ? "_blank" : undefined} rel={external ? "noreferrer" : undefined}>
+      <strong>{title}</strong>
+      {description && <span>{description}</span>}
+      {external && <span class="itw-visually-hidden"> (otevře se v novém panelu)</span>}
+    </a>
+  ) : (
+    <p><strong>{title}</strong>{description && <span>{description}</span>}</p>
+  )}
+</div>

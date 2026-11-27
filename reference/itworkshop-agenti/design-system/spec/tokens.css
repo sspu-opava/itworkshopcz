@@ -1,0 +1,58 @@
+/* ITW Design System 1.0.0 – pracovní tokeny, bez změny původní značky. */
+:root {
+  --blue: #003399;
+  --cyan: #00CCFF;
+  --night: #081426;
+  --ice: #EAF8FC;
+  --ink: #172B42;
+  --muted: #516477;
+  --line: #D9E4EE;
+  --good: #166B49;
+  --bad: #A33A2C;
+  --white: #FFFFFF;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --page-max: 1100px;
+  --page-pad: 40px;
+  --page-pad-mobile: 19px;
+  --toc-width: 204px;
+  --layout-gap: 32px;
+  --breakpoint: 760px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --font-body: Arial, Helvetica, sans-serif;
+  --font-code: Consolas, "Liberation Mono", monospace;
+  --font-size: 16px;
+  --line-height: 1.65;
+  --h1-size: clamp(33px, 4vw, 52px);
+  --h2-size: 25px;
+  --h3-size: 18px;
+  --itw-surface: var(--white);
+  --itw-surface-info: var(--ice);
+  --itw-surface-lab: var(--night);
+  --itw-text: var(--ink);
+  --itw-text-muted: var(--muted);
+  --itw-action: var(--blue);
+  --itw-accent: var(--cyan);
+  --itw-border-decoration: var(--line);
+  --itw-border-control: var(--muted);
+  --itw-focus: var(--blue);
+  --itw-success: var(--good);
+  --itw-error: var(--bad);
+}
+[data-itw-theme="dark"] {
+  --itw-surface: var(--night);
+  --itw-text: var(--white);
+  --itw-text-muted: var(--ice);
+  --itw-action: var(--cyan);
+  --itw-focus: var(--cyan);
+  --itw-border-control: var(--ice);
+  --itw-success: #73E6AB;
+  --itw-error: #FFAB91;
+}
+/* CSS custom properties cannot be used directly in @media conditions. */

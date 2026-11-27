@@ -1,0 +1,2 @@
+ITWORKSHOP / Studie 05 A–B
+30 dvojic, 60 samostatných SVG, 4 katalogy SVG a 4 PNG náhledy. A = jednotný závorkový rámec; B = samostatná kompozice. Oblouky jsou původní vektorové křivky logotyp.svg; doplňkové funkční piktogramy používají jednoduché linie, body, obdélníky a trojúhelníky. Jednotný čtvercový viewBox 160 × 160. Výchozí barva #00CCFF přes currentColor; pro světlé pozadí #003399. Pracovní návrhy, neproběhlo uživatelské testování.

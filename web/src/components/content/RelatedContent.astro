@@ -1,0 +1,25 @@
+interface Item {
+  title: string;
+  href?: string;
+  description?: string;
+}
+
+interface Props {
+  title?: string;
+  items: Item[];
+}
+
+const { title = "Související obsah", items } = Astro.props;
+---
+
+<nav class="itw-related" aria-label={title}>
+  <h2>{title}</h2>
+  <ul>
+    {items.map((item) => (
+      <li>
+        {item.href ? <a href={item.href}>{item.title}</a> : <span>{item.title}</span>}
+        {item.description && <p>{item.description}</p>}
+      </li>
+    ))}
+  </ul>
+</nav>

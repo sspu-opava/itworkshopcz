@@ -1,0 +1,15 @@
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<section class="itw-lab-shell" aria-label={`Laboratoř: ${title}`}>
+  <p class="itw-eyebrow">Laboratoř</p>
+  <h2>{title}</h2>
+  {description && <p>{description}</p>}
+  <div class="itw-lab-shell__content"><slot /></div>
+  <p class="itw-lab-shell__note">Ovládání laboratoře bude doplněno v etapě 4.</p>
+</section>

@@ -1,0 +1,22 @@
+---
+interface HeadingItem {
+  id: string;
+  title: string;
+}
+
+interface Props {
+  title?: string;
+  items: HeadingItem[];
+}
+
+const { title = "Obsah", items } = Astro.props;
+---
+
+{items.length > 0 && (
+  <nav class="itw-toc" aria-label={title}>
+    <h2>{title}</h2>
+    <ol>
+      {items.map((item) => <li><a href={`#${item.id}`}>{item.title}</a></li>)}
+    </ol>
+  </nav>
+)}

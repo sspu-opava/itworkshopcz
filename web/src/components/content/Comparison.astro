@@ -1,0 +1,21 @@
+interface ComparisonItem {
+  title: string;
+  description: string;
+}
+
+interface Props {
+  items: ComparisonItem[];
+}
+
+const { items } = Astro.props;
+---
+
+<div class="itw-comparison">
+  {items.map((item) => (
+    <article class="itw-comparison__item">
+      <h3>{item.title}</h3>
+      <p>{item.description}</p>
+    </article>
+  ))}
+  <slot />
+</div>

@@ -1,0 +1,14 @@
+---
+interface Props {
+  title?: string;
+  width?: "reading" | "wide";
+}
+
+const { title, width = "reading" } = Astro.props;
+---
+
+<div class={`itw-page-layout itw-page-layout--${width}`}>
+  {title && <h1 class="itw-page-layout__title">{title}</h1>}
+  <slot name="aside" />
+  <div class="itw-page-layout__content"><slot /></div>
+</div>

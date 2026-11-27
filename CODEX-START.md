@@ -1,0 +1,6 @@
+# První zadání pro Codex
+Použij kořenové AGENTS.md. Přečti README.md a všechny soubory v docs/. Prohlédni skutečné podklady v reference/itworkshop-agenti/ a reference/catalog-v1/. Použij zejména instrukce ITW Design System. Implementujeme ITWORKSHOP Core 1.0, nikoli redesign identity ani novou dynamickou aplikaci.
+
+Nyní realizuj pouze etapy 0 a 1 z docs/IMPLEMENTATION.md. Nejprve zdokumentuj inventuru, ověř integritu SVG a kompatibilitu nástrojů, poté vytvoř funkční Astro SSG projekt ve web/. Použij původní logotyp, existující tokeny, jednotný layout, českou navigaci, základní homepage a 404. Nastav TypeScript strict, npm lockfile, lokální build a kontrolní příkazy. Zatím nepřidávej API, databázi, účty, tracking ani cloudové závislosti. Nepřepisuj reference/. Neprováděj deploy ani push. Nepoužívej generované náhrady originálního SVG.
+
+Proveď skutečný check/build a dostupné testy, zkontroluj mobilní layout a pořiď screenshoty. Aktualizuj docs/PROGRESS.md a README s příkazy pro Windows. Pokud chybí prostředí nebo síť, popiš konkrétní omezení a neprohlašuj test za provedený. Odevzdej souhrn změn, výsledky testů, náhledy, otevřené otázky a doporučený commit. Zastav před etapou 2, abych mohl schválit grafickou a technickou podobu základu.

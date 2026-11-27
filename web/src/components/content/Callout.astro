@@ -1,0 +1,18 @@
+---
+import Icon from "../brand/Icon.astro";
+
+interface Props {
+  kind: "tip" | "question" | "reflection" | "explanation" | "warning" | "experiment";
+  title: string;
+}
+
+const { kind, title } = Astro.props;
+---
+
+<aside class={`itw-callout itw-callout--${kind}`}>
+  <div class="itw-callout__heading">
+    <Icon name={kind} decorative size={30} />
+    <h3>{title}</h3>
+  </div>
+  <div class="itw-callout__body"><slot /></div>
+</aside>

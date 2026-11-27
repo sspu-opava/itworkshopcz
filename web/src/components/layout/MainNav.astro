@@ -1,0 +1,14 @@
+---
+interface Props {
+  navMode?: "home" | "subpage";
+}
+
+const { navMode = "home" } = Astro.props;
+const formatHref = navMode === "home" ? "#formaty" : "/#formaty";
+const principlesHref = navMode === "home" ? "#zasady" : "/#zasady";
+---
+
+<nav class="main-nav" aria-label="Hlavní navigace">
+  <a href={formatHref}>Formáty</a>
+  <a href={principlesHref}>Zásady webu</a>
+</nav>

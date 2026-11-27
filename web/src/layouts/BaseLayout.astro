@@ -1,0 +1,35 @@
+---
+import SiteFooter from "../components/layout/SiteFooter.astro";
+import SiteHeader from "../components/layout/SiteHeader.astro";
+import "../styles/tokens.css";
+import "../styles/global.css";
+import "../styles/components.css";
+
+interface Props {
+  title: string;
+  description: string;
+  navMode?: "home" | "subpage";
+}
+
+const { title, description, navMode = "home" } = Astro.props;
+---
+
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#FFFFFF" />
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/assets/otazka.svg" />
+    <title>{title}</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#obsah">Přeskočit na hlavní obsah</a>
+    <SiteHeader navMode={navMode} />
+    <main id="obsah">
+      <slot />
+    </main>
+    <SiteFooter />
+  </body>
+</html>

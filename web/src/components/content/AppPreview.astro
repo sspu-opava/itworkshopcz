@@ -1,0 +1,18 @@
+---
+interface Props {
+  src?: string;
+  alt?: string;
+  caption?: string;
+}
+
+const { src, alt, caption } = Astro.props;
+---
+
+{src && alt ? (
+  <figure class="itw-app-preview">
+    <img src={src} alt={alt} loading="lazy" />
+    {caption && <figcaption>{caption}</figcaption>}
+  </figure>
+) : (
+  <p class="itw-empty-state">Ukázka aplikace se zobrazí po dodání skutečného screenshotu a textového popisu.</p>
+)}

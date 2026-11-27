@@ -1,0 +1,15 @@
+interface Props {
+  title: string;
+  instructions: string;
+}
+
+const { title, instructions } = Astro.props;
+---
+
+<section class="itw-game-shell" aria-label={`Hra: ${title}`}>
+  <p class="itw-eyebrow">Herní shell</p>
+  <h2>{title}</h2>
+  <p>{instructions}</p>
+  <div class="itw-game-shell__board"><slot /></div>
+  <p class="itw-game-shell__note">Herní logika, ovládání a reset budou doplněny v etapě 4.</p>
+</section>

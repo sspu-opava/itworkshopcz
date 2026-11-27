@@ -1,0 +1,23 @@
+interface Props {
+  src?: string;
+  poster?: string;
+  type?: string;
+  description?: string;
+  captions?: string;
+}
+
+const { src, poster, type, description = "Video", captions } = Astro.props;
+---
+
+<figure class="itw-media">
+  {src ? (
+    <video controls preload="none" poster={poster}>
+      <source src={src} type={type} />
+      {captions && <track kind="captions" src={captions} srcLang="cs" label="Čeština" default />}
+      Váš prohlížeč nepodporuje přehrávání videa. <a href={src}>Stáhnout video</a>.
+    </video>
+  ) : (
+    <p class="itw-empty-state">{description}: video zatím není přiloženo.</p>
+  )}
+  {description && src && <figcaption>{description}</figcaption>}
+</figure>

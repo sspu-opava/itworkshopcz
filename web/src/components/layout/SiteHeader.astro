@@ -1,0 +1,17 @@
+---
+import Logo from "../brand/Logo.astro";
+import MainNav from "./MainNav.astro";
+
+interface Props {
+  navMode?: "home" | "subpage";
+}
+
+const { navMode = "home" } = Astro.props;
+---
+
+<header class="site-header">
+  <div class="site-width site-header__inner">
+    <Logo href="/" size="header" label="ITWORKSHOP – úvodní stránka" />
+    <MainNav navMode={navMode} />
+  </div>
+</header>

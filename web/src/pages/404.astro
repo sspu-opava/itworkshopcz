@@ -1,0 +1,16 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout
+  title="Stránka nenalezena — ITWORKSHOP"
+  description="Požadovanou stránku se nepodařilo najít. Vrať se na úvod ITWORKSHOPU."
+  navMode="subpage"
+>
+  <section class="not-found site-width" aria-labelledby="not-found-title">
+    <p class="eyebrow">CHYBA 404</p>
+    <h1 id="not-found-title">Tuhle stránku se nepodařilo najít.</h1>
+    <p>Zkontroluj adresu, nebo se vrať na úvod a pokračuj odtud.</p>
+    <a class="button button--primary" href="/">Zpět na úvod</a>
+  </section>
+</BaseLayout>

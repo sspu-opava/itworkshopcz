@@ -1,0 +1,25 @@
+---
+interface Props {
+  code: string;
+  language?: string;
+  filename?: string;
+}
+
+const { code, language = "text", filename } = Astro.props;
+---
+
+<section class="itw-code-block" data-itw-code-block>
+  {(filename || language) && (
+    <header class="itw-code-block__header">
+      {filename && <span>{filename}</span>}
+      <span class="itw-code-block__language">{language}</span>
+      <button class="itw-code-block__copy" type="button" data-copy-code>Kopírovat kód</button>
+    </header>
+  )}
+  <pre tabindex="0"><code data-code-content>{code}</code></pre>
+  <p class="itw-code-block__status" role="status" aria-live="polite" data-copy-status></p>
+</section>
+
+<script>
+  import "../../scripts/code-block.ts";
+</script>

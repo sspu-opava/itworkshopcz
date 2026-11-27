@@ -1,0 +1,20 @@
+interface Props {
+  eyebrow?: string;
+  title: string;
+  lead?: string;
+  image?: string;
+  imageAlt?: string;
+  headingLevel?: 1 | 2 | 3;
+}
+
+const { eyebrow, title, lead, image, imageAlt, headingLevel = 1 } = Astro.props;
+---
+
+<header class="itw-article-header">
+  <div class="itw-article-header__copy">
+    {eyebrow && <p class="itw-eyebrow">{eyebrow}</p>}
+    {headingLevel === 1 ? <h1>{title}</h1> : headingLevel === 2 ? <h2>{title}</h2> : <h3>{title}</h3>}
+    {lead && <p class="itw-article-header__lead">{lead}</p>}
+  </div>
+  {image && imageAlt && <img class="itw-article-header__image" src={image} alt={imageAlt} />}
+</header>

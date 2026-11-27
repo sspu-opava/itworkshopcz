@@ -1,0 +1,14 @@
+interface Props {
+  variant?: "primary" | "secondary";
+  type?: "button" | "submit" | "reset";
+  disabled?: boolean;
+  name?: string;
+  value?: string;
+}
+
+const { variant = "primary", type = "button", disabled = false, name, value } = Astro.props;
+---
+
+<button class={`itw-button itw-button--${variant}`} type={type} disabled={disabled} name={name} value={value}>
+  <slot />
+</button>

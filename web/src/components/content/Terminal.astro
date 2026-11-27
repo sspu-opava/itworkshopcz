@@ -1,0 +1,12 @@
+interface Props {
+  command: string;
+  output?: string;
+}
+
+const { command, output } = Astro.props;
+---
+
+<figure class="itw-terminal">
+  <figcaption>Terminál · ukázka příkazu</figcaption>
+  <pre><code><span aria-hidden="true">$ </span>{command}</code>{output && <code class="itw-terminal__output">{output}</code>}</pre>
+</figure>
